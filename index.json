@@ -38,5 +38,21 @@
   "status": "public",
   "file": "TC_3-22.9.txt",
   "url": "https://armypubs.army.mil/epubs/DR_pubs/DR_a/pdf/web/ARN19927_TC_3-22x9_C3_FINAL_WEB.pdf"
+ },
+ "TC 3-21.76": {
+  "date": "2025-09-19",
+  "edition": "Sep 2025",
+  "title": "RANGER HANDBOOK",
+  "status": "public",
+  "file": "TC_3-21.76.txt",
+  "url": "https://armypubs.army.mil/epubs/DR_pubs/DR_a/ARN45113-TC_3-21.76-000-WEB-2.pdf"
+ },
+ "FM 3-11": {
+  "date": "2025-04-10",
+  "edition": "Apr 2025",
+  "title": "CHEMICAL, BIOLOGICAL, RADIOLOGICAL, AND NUCLEAR OPERATIONS",
+  "status": "public",
+  "file": "FM_3-11.txt",
+  "url": "https://armypubs.army.mil/epubs/DR_pubs/DR_a/ARN43472-FM_3-11-000-WEB-1.pdf"
  }
 }
