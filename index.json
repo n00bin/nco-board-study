@@ -1,0 +1,42 @@
+{
+ "AR 600-85": {
+  "date": "2026-12-15",
+  "edition": "Dec 2026",
+  "title": "THE ARMY SUBSTANCE ABUSE PROGRAM",
+  "status": "public",
+  "file": "AR_600-85.txt",
+  "url": "https://armypubs.army.mil/epubs/DR_pubs/DR_a/ARN47629-AR_600-85-000-WEB-1.pdf"
+ },
+ "ATP 4-02.11": {
+  "date": "2026-03-23",
+  "edition": "Mar 2026",
+  "title": "ARMY TECHNIQUES PUBLICATION FOR CASUALTY RESPONSE, TACTICAL COMBAT CASUALTY CARE, AND FIRST AID",
+  "status": "public",
+  "file": "ATP_4-02.11.txt",
+  "url": "https://armypubs.army.mil/epubs/DR_pubs/DR_a/ARN46159-ATP_4-02.11-000-WEB-1.pdf"
+ },
+ "ATP 4-02.2": {
+  "date": "2019-07-12",
+  "edition": "Jul 2019",
+  "title": "MEDICAL EVACUATION",
+  "status": "public",
+  "file": "ATP_4-02.2.txt",
+  "url": "https://armypubs.army.mil/epubs/DR_pubs/DR_a/pdf/web/ARN17834_ATP%204-02x2%20FINAL%20WEB.pdf"
+ },
+ "FM 6-99": {
+  "date": "2021-05-17",
+  "edition": "May 2021",
+  "title": "U.S. ARMY REPORT AND MESSAGE FORMATS",
+  "status": "public",
+  "file": "FM_6-99.txt",
+  "url": "https://armypubs.army.mil/epubs/DR_pubs/DR_a/ARN34470-FM_6-99-000-WEB-1.pdf"
+ },
+ "TC 3-22.9": {
+  "date": "2016-05-13",
+  "edition": "May 2016",
+  "title": "RIFLE AND CARBINE (THIS ITEM IS PUBLISHED W/ BASIC INCL C1- C3).",
+  "status": "public",
+  "file": "TC_3-22.9.txt",
+  "url": "https://armypubs.army.mil/epubs/DR_pubs/DR_a/pdf/web/ARN19927_TC_3-22x9_C3_FINAL_WEB.pdf"
+ }
+}
