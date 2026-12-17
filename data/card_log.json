@@ -529,6 +529,111 @@
     }
    ],
    "removed": []
+  },
+  {
+   "date": "2026-12-17",
+   "version": "3.81.3",
+   "source": "ATP 4-02.11",
+   "added": [
+    {
+     "id": "atp4-02-11-01",
+     "why": "New card: Phases of care as listed in para 3-36"
+    },
+    {
+     "id": "atp4-02-11-02",
+     "why": "New card: CUF priorities from paras 3-37, 3-39, 3-72 and 4-7"
+    },
+    {
+     "id": "atp4-02-11-03",
+     "why": "New card: Definition of TFC in para 3-51"
+    },
+    {
+     "id": "atp4-02-11-04",
+     "why": "New card: States the leading preventable cause of death, para 4-1"
+    },
+    {
+     "id": "atp4-02-11-05",
+     "why": "New card: MARCH sequence from paras 3-94 and 3-95"
+    },
+    {
+     "id": "atp4-02-11-06",
+     "why": "New card: PAWS and its timing from paras 3-96 and 3-97"
+    },
+    {
+     "id": "atp4-02-11-07",
+     "why": "New card: Goals stated in para 3-64"
+    },
+    {
+     "id": "atp4-02-11-08",
+     "why": "New card: Hasty TQ technique and time standard, paras 4-9, 4-11 and 4-41"
+    },
+    {
+     "id": "atp4-02-11-09",
+     "why": "New card: Deliberate TQ placement, paras 4-39 and 4-62"
+    },
+    {
+     "id": "atp4-02-11-10",
+     "why": "New card: Places to avoid, paras 4-9 and 4-63"
+    },
+    {
+     "id": "atp4-02-11-11",
+     "why": "New card: TQ time documentation and removal, paras 4-40, 4-41 and 4-63"
+    },
+    {
+     "id": "atp4-02-11-12",
+     "why": "New card: Safe TQ duration, para 4-40"
+    },
+    {
+     "id": "atp4-02-11-13",
+     "why": "New card: List of signs in para 4-5"
+    },
+    {
+     "id": "atp4-02-11-14",
+     "why": "New card: Hemostatic dressing use, paras 4-45, 4-49 and 4-69"
+    },
+    {
+     "id": "atp4-02-11-15",
+     "why": "New card: Kit priority, paras 3-47 and 4-9"
+    },
+    {
+     "id": "atp4-02-11-16",
+     "why": "New card: Triage categories, para 3-89"
+    },
+    {
+     "id": "atp4-02-11-17",
+     "why": "New card: Airway techniques, paras 5-18 to 5-20"
+    },
+    {
+     "id": "atp4-02-11-18",
+     "why": "New card: Recovery position, paras 5-23 and 5-24"
+    },
+    {
+     "id": "atp4-02-11-19",
+     "why": "New card: Signs of shock listed in para 7-6"
+    },
+    {
+     "id": "atp4-02-11-20",
+     "why": "New card: Shock prevention steps, paras 7-11 to 7-17"
+    },
+    {
+     "id": "atp4-02-11-21",
+     "why": "New card: Hypothermia and bleeding, paras 8-5, 8-11 and 8-24"
+    },
+    {
+     "id": "atp4-02-11-22",
+     "why": "New card: Heat exhaustion and heat stroke, paras 17-9 to 17-15"
+    },
+    {
+     "id": "atp4-02-11-23",
+     "why": "New card: Frostbite first aid, para 17-25"
+    },
+    {
+     "id": "atp4-02-11-24",
+     "why": "New card: Tier definitions, paras 3-5 to 3-9"
+    }
+   ],
+   "updated": [],
+   "removed": []
   }
  ],
  "reviewed": {
