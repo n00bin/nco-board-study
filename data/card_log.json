@@ -531,6 +531,11 @@
    "removed": []
   }
  ],
- "reviewed": {},
+ "reviewed": {
+  "TC 3-21.76": {
+   "date": "2026-12-17",
+   "why": "The Ranger Handbook (Sep 2025) does not teach map reading or land navigation basics. It has no material on map colors, terrain features, reading grid coordinates, declination, or setting a pace count, so it cannot support the cards this topic needs. A land navigation manual is needed instead."
+  }
+ },
  "skipped": {}
 }
