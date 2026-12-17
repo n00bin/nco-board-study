@@ -57,5 +57,5 @@ jobs:
           git push -q origin HEAD:army-sources
           if [ "$(cat refused.json)" != "{}" ]; then
             { echo "These card changes did not pass the checks, so the app was not changed. The next Claude run will see this and try again."; echo; echo '```'; head -c 30000 refused.json; echo; echo '```'; } > "$RUNNER_TEMP/refused.md"
-            gh issue create --title "Card changes refused ($(date -u +%F))" --body-file "$RUNNER_TEMP/refused.md"
+            gh issue create --assignee "$GITHUB_REPOSITORY_OWNER" --title "Card changes refused ($(date -u +%F))" --body-file "$RUNNER_TEMP/refused.md"
           fi

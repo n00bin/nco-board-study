@@ -64,5 +64,5 @@ jobs:
           GH_TOKEN: ${{ github.token }}
         run: |
           if [ -f "$RUNNER_TEMP/problems.md" ]; then
-            gh issue create --title "Publications the app can't use ($(date -u +%F))" --body-file "$RUNNER_TEMP/problems.md"
+            gh issue create --assignee "$GITHUB_REPOSITORY_OWNER" --title "Publications the app can't use ($(date -u +%F))" --body-file "$RUNNER_TEMP/problems.md"
           fi
