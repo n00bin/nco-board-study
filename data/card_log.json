@@ -1,0 +1,536 @@
+{
+ "entries": [
+  {
+   "date": "2026-12-17",
+   "version": "3.81.1",
+   "source": "AR 600-85",
+   "added": [],
+   "updated": [
+    {
+     "id": "ar60085-01",
+     "why": "Same; AR 600-85 is still The Army Substance Abuse Program, para 1-1"
+    },
+    {
+     "id": "ar60085-02",
+     "why": "Same name; tenets follow-up still para 1-7c"
+    },
+    {
+     "id": "ar60085-03",
+     "why": "New para 1-7a restates ASAP's purpose as building readiness and resilience; it no longer speaks of returning Soldiers to duty"
+    },
+    {
+     "id": "ar600-85-d001",
+     "why": "Same tenets, para 1-7c; follow-up para 1-7c(1)"
+    },
+    {
+     "id": "ar600-85-d002",
+     "why": "Same; table 1-1 (deterrence/drug testing) still says random drug testing"
+    },
+    {
+     "id": "ar600-85-d003",
+     "why": "Same rule; the procedures pamphlet is still named in para 1-3"
+    },
+    {
+     "id": "ar600-85-d004",
+     "why": "Same 120-day URI and 30-180 day R-URI windows, para 2-21f"
+    },
+    {
+     "id": "ar600-85-d005",
+     "why": "Same 5 working days, para 2-14k"
+    },
+    {
+     "id": "ar600-85-d006",
+     "why": "Same E-5 promotable minimum, para 2-28c"
+    },
+    {
+     "id": "ar600-85-d007",
+     "why": "Same 30 days, para 2-28d"
+    },
+    {
+     "id": "ar600-85-d008",
+     "why": "Same 5-working-day referral and 60-day completion, para 2-17ee"
+    },
+    {
+     "id": "ar600-85-d010",
+     "why": "Same 12-month rule, para 1-7d(4)"
+    },
+    {
+     "id": "ar600-85-d011",
+     "why": "Same form title, para 2-27c"
+    },
+    {
+     "id": "ar600-85-d012",
+     "why": "Same 30-day rule, para 1-8d"
+    },
+    {
+     "id": "ar600-85-d013",
+     "why": "Same, para 1-7d(3)"
+    },
+    {
+     "id": "ar600-85-d014",
+     "why": "Same 24 hours, para 2-17n"
+    },
+    {
+     "id": "ar600-85-d015",
+     "why": "Same form, para 2-28j"
+    },
+    {
+     "id": "ar600-85-d016",
+     "why": "Same form, para 2-28r"
+    },
+    {
+     "id": "ar600-85-d019",
+     "why": "Same 60 calendar days, para 2-29n"
+    },
+    {
+     "id": "ar600-85-d020",
+     "why": "Same five duty days, para 2-29m"
+    },
+    {
+     "id": "ar600-85-d021",
+     "why": "Same E-5 minimum, para 2-29d"
+    },
+    {
+     "id": "ar600-85-d027",
+     "why": "Same 120-day URI and 30-180 day R-URI, para 2-28i"
+    },
+    {
+     "id": "ar600-85-d105",
+     "why": "Same glossary definition"
+    },
+    {
+     "id": "ar600-85-d106",
+     "why": "Same glossary definition"
+    },
+    {
+     "id": "ar600-85-d107",
+     "why": "Same glossary definition"
+    },
+    {
+     "id": "ar600-85-d109",
+     "why": "Same glossary definition"
+    },
+    {
+     "id": "ar600-85-d112",
+     "why": "Same glossary definition"
+    },
+    {
+     "id": "ar600-85-d018",
+     "why": "Same rule, now in para 4-2c"
+    },
+    {
+     "id": "ar600-85-d022",
+     "why": "Same rule, now in para 4-2k"
+    },
+    {
+     "id": "ar600-85-d023",
+     "why": "Same rule, now in para 4-5"
+    },
+    {
+     "id": "ar600-85-d024",
+     "why": "Same rule, now in para 3-4"
+    },
+    {
+     "id": "ar600-85-d025",
+     "why": "Same rule, now in para 3-3a"
+    },
+    {
+     "id": "ar600-85-d026",
+     "why": "Same rule, now in para 4-2j"
+    },
+    {
+     "id": "ar600-85-d028",
+     "why": "Same rule, now in para 3-2c"
+    },
+    {
+     "id": "ar600-85-d029",
+     "why": "Same rule, now in para 4-8b"
+    },
+    {
+     "id": "ar600-85-d030",
+     "why": "Same rule, now in para 4-9c(1)"
+    },
+    {
+     "id": "ar600-85-d031",
+     "why": "Same rule, now in para 4-10b"
+    },
+    {
+     "id": "ar600-85-d032",
+     "why": "Same rule, now in para 4-13b"
+    },
+    {
+     "id": "ar600-85-d033",
+     "why": "Same rule, now in para 4-12b"
+    },
+    {
+     "id": "ar600-85-d034",
+     "why": "Same rule, now in para 4-11e"
+    },
+    {
+     "id": "ar600-85-d035",
+     "why": "Same rule, now in para 4-14b(3)(d)"
+    },
+    {
+     "id": "ar600-85-d036",
+     "why": "Same rule, now in para 4-14b(3)(b)"
+    },
+    {
+     "id": "ar600-85-d037",
+     "why": "Same form name, spelled out in para 4-2s"
+    },
+    {
+     "id": "ar600-85-d038",
+     "why": "Same rule, now in para 4-15c"
+    },
+    {
+     "id": "ar600-85-d039",
+     "why": "Same rule, now in para 4-15e"
+    },
+    {
+     "id": "ar600-85-d040",
+     "why": "Same fact, now in para 5-2"
+    },
+    {
+     "id": "ar600-85-d041",
+     "why": "Same rule, now in para 5-6b"
+    },
+    {
+     "id": "ar600-85-d042",
+     "why": "Same rule, now in para 4-24a"
+    },
+    {
+     "id": "ar600-85-d043",
+     "why": "Same list, still para 5-26a"
+    },
+    {
+     "id": "ar600-85-d044",
+     "why": "Same rule, now in para 5-33b"
+    },
+    {
+     "id": "ar600-85-d045",
+     "why": "Same rule, now in para 6-7a"
+    },
+    {
+     "id": "ar600-85-d050",
+     "why": "Same rule, now in para 7-5d"
+    },
+    {
+     "id": "ar600-85-d017",
+     "why": "Same form name, spelled out in para 4-2s"
+    },
+    {
+     "id": "sit-11",
+     "why": "Same rules, same paragraph numbers (3-2b, 3-2e(5), 3-2g, 3-3b, 3-4c, 3-5c-d)"
+    },
+    {
+     "id": "sit-12",
+     "why": "Same rules, same paragraph numbers (3-3a, 3-8, 7-1a, 7-6a)"
+    },
+    {
+     "id": "sit-35",
+     "why": "Same rules, new edition refs; dropped the supervisor rule (para 3-2g), which covers Soldiers under your supervision, not a peer"
+    },
+    {
+     "id": "sit-48",
+     "why": "AD 2026-14 is rescinded; the kratom ban, Art. 92 punishment, and SUD evaluation/ADAPT rule are now in AR 600-85 para 4-2"
+    },
+    {
+     "id": "ar60085-04",
+     "why": "Same policy, now in paras 10-11 and 10-12a; answer now states its exact scope"
+    },
+    {
+     "id": "ar60085-05",
+     "why": "Same rule, still in para 7-3a"
+    },
+    {
+     "id": "ar60085-06",
+     "why": "Same rule, still in para 7-4b"
+    },
+    {
+     "id": "ar600-85-d009",
+     "why": "Same rule, now in para 10-12a; question now matches its exact scope (UCMJ actions and characterization of service)"
+    },
+    {
+     "id": "ar600-85-d046",
+     "why": "Same list, still in para 7-2a"
+    },
+    {
+     "id": "ar600-85-d047",
+     "why": "Same rule, still in para 7-3a"
+    },
+    {
+     "id": "ar600-85-d048",
+     "why": "Same rule, still in para 7-3f"
+    },
+    {
+     "id": "ar600-85-d049",
+     "why": "Same rule, still in para 7-4b"
+    },
+    {
+     "id": "ar600-85-d051",
+     "why": "Same rule, still in para 8-4d"
+    },
+    {
+     "id": "ar600-85-d052",
+     "why": "Same rule, still in para 8-5d"
+    },
+    {
+     "id": "ar600-85-d053",
+     "why": "Same rule, still in para 9-6a(1)"
+    },
+    {
+     "id": "ar600-85-d054",
+     "why": "Same rule, still in para 9-9b"
+    },
+    {
+     "id": "ar600-85-d055",
+     "why": "Same rule, still in para 9-14a"
+    },
+    {
+     "id": "ar600-85-d056",
+     "why": "Same rule, still in para 9-11a"
+    },
+    {
+     "id": "ar600-85-d057",
+     "why": "Same term, still in para 10-2a"
+    },
+    {
+     "id": "ar600-85-d058",
+     "why": "Same rule, still in para 10-6a(1)"
+    },
+    {
+     "id": "ar600-85-d059",
+     "why": "Same codes, still in para 10-6e"
+    },
+    {
+     "id": "ar600-85-d060",
+     "why": "Same rule, still in para 10-8a"
+    },
+    {
+     "id": "ar600-85-d061",
+     "why": "Same rule, still in para 10-12a"
+    },
+    {
+     "id": "ar600-85-d062",
+     "why": "Same rule, still in para 10-12b"
+    },
+    {
+     "id": "ar600-85-d063",
+     "why": "Same form, now cited to paras 10-19c and 10-27"
+    },
+    {
+     "id": "ar600-85-d064",
+     "why": "Same rule, still in para 10-22d"
+    },
+    {
+     "id": "ar600-85-d065",
+     "why": "Same penalties, still in para 10-30"
+    },
+    {
+     "id": "ar600-85-d066",
+     "why": "Same timeline, still in para 11-1"
+    },
+    {
+     "id": "ar600-85-d067",
+     "why": "Same rule, still in para 11-4c"
+    },
+    {
+     "id": "ar600-85-d068",
+     "why": "Same rule, still in para 12-3a (repeated in 12-5a)"
+    },
+    {
+     "id": "ar600-85-d069",
+     "why": "Same rule, still in para 12-3b"
+    },
+    {
+     "id": "ar600-85-d070",
+     "why": "Same definition, still factor 14 in table 12-1"
+    },
+    {
+     "id": "ar600-85-d071",
+     "why": "Same definition, still in para 14-1a"
+    },
+    {
+     "id": "ar600-85-d075",
+     "why": "Same authority, still in para 13-1b"
+    },
+    {
+     "id": "ar600-85-d076",
+     "why": "Same functions, still in para 13-2b"
+    },
+    {
+     "id": "ar600-85-d077",
+     "why": "Same rule, now in paras 2-21f and 12-6; question now says \"at least\", as chapter 2 does"
+    },
+    {
+     "id": "ar600-85-d078",
+     "why": "Same window, still in para 12-6"
+    },
+    {
+     "id": "ar600-85-d108",
+     "why": "The new edition's body (para 12-6 and chapter 2) says 30 to 180 days; only the glossary still says 90 to 180, so the card now follows para 12-6"
+    },
+    {
+     "id": "sit-13",
+     "why": "Same rules, new edition refs; Limited Use now stated as in para 10-12a (Honorable if protected evidence is used)"
+    },
+    {
+     "id": "ar600-85-d079",
+     "why": "Same rule, now in para 15-6a and b"
+    },
+    {
+     "id": "ar600-85-d080",
+     "why": "Same rule, now in para 15-7"
+    },
+    {
+     "id": "ar600-85-d081",
+     "why": "Same rule, now in para 16-2a"
+    },
+    {
+     "id": "ar600-85-d082",
+     "why": "Same rule, now in para 16-7a and b"
+    },
+    {
+     "id": "ar600-85-d083",
+     "why": "Same rule, now in para 16-6g"
+    },
+    {
+     "id": "ar600-85-d084",
+     "why": "Same rule, now in para 16-11b(2)"
+    },
+    {
+     "id": "ar600-85-d085",
+     "why": "Same rule, now in app B, para B-3c"
+    },
+    {
+     "id": "ar600-85-d086",
+     "why": "Same rule, now in app B, para B-6"
+    },
+    {
+     "id": "ar600-85-d087",
+     "why": "Same rule, now in app B, para B-7a"
+    },
+    {
+     "id": "ar600-85-d088",
+     "why": "Same rule, now in app B, para B-11a"
+    },
+    {
+     "id": "ar600-85-d089",
+     "why": "Same rule, now in app B, para B-3a"
+    },
+    {
+     "id": "ar600-85-d090",
+     "why": "Same rule, now in app B, para B-5"
+    },
+    {
+     "id": "ar600-85-d091",
+     "why": "Same wording, now in app B, para B-10"
+    },
+    {
+     "id": "ar600-85-d092",
+     "why": "Same definition, now in app B, para B-12a"
+    },
+    {
+     "id": "ar600-85-d093",
+     "why": "Same rule, now in app D, para D-5m"
+    },
+    {
+     "id": "ar600-85-d094",
+     "why": "Same rule, now in app D, para D-4d"
+    },
+    {
+     "id": "ar600-85-d095",
+     "why": "Same rule, now in app B, para B-3j"
+    },
+    {
+     "id": "ar600-85-d097",
+     "why": "Same form, prescribed in para 10-19c"
+    },
+    {
+     "id": "ar600-85-d098",
+     "why": "Same rule, now in app D, para D-4c"
+    },
+    {
+     "id": "ar600-85-d099",
+     "why": "Same rule, now in app D, para D-12b"
+    },
+    {
+     "id": "ar600-85-d100",
+     "why": "Same rule, now in app D, para D-12b"
+    },
+    {
+     "id": "ar600-85-d101",
+     "why": "Same rule, now in app D, para D-11b"
+    },
+    {
+     "id": "ar600-85-d102",
+     "why": "Same rule, now in app D, para D-11d"
+    },
+    {
+     "id": "ar600-85-d103",
+     "why": "Same rule, now in app D, para D-11f"
+    },
+    {
+     "id": "ar600-85-d104",
+     "why": "Same rule, now in app D, paras D-7 and D-11g"
+    },
+    {
+     "id": "ar600-85-d110",
+     "why": "Same rule, now in app G, para G-3"
+    },
+    {
+     "id": "ar600-85-d111",
+     "why": "Same rule, now in app G, para G-3"
+    },
+    {
+     "id": "sit-10",
+     "why": "Same rules; need-to-know restriction moved from para 2-18o to 2-17o, other paras unchanged"
+    },
+    {
+     "id": "ar600-85-d072",
+     "why": "Same rule, now in para 16-8c(2)"
+    },
+    {
+     "id": "ar600-85-d073",
+     "why": "Same rule, now in para 16-11b"
+    },
+    {
+     "id": "ar600-85-d074",
+     "why": "Same form, now in para 16-7f(1)"
+    },
+    {
+     "id": "ar600-85-k01",
+     "why": "AD 2026-14 is rescinded; the kratom ban is now AR 600-85 para 4-2s, and its list of banned acts is slightly different"
+    },
+    {
+     "id": "ar600-85-k02",
+     "why": "Same rule; AD 2026-14 is rescinded and the rule is now AR 600-85 para 4-2t"
+    },
+    {
+     "id": "ar600-85-k03",
+     "why": "Same rule; AD 2026-14 is rescinded and the rule is now AR 600-85 para 4-2u"
+    }
+   ],
+   "removed": []
+  },
+  {
+   "date": "2026-12-17",
+   "version": "3.81.2",
+   "source": "AR 600-85",
+   "added": [],
+   "updated": [
+    {
+     "id": "sit-27",
+     "why": "Rights form and legal advice are still in app B, B-5 of the new edition"
+    },
+    {
+     "id": "sit-40",
+     "why": "The 30-day ASAP briefing for new Soldiers moved from para 2-29d to 2-29e"
+    }
+   ],
+   "removed": []
+  }
+ ],
+ "reviewed": {},
+ "skipped": {}
+}

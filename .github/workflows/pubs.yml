@@ -1,0 +1,68 @@
+# Every day: is there a newer edition of anything the cards cite, or a new Army Directive? data/pubs.json shows it in the app.
+# The text of publications the cards need goes to the "army-sources" branch, only if the publication allows public release.
+# A publication that can't be used opens an issue (GitHub emails it). If the Army's site can't be read, the job fails,
+# GitHub emails about that too, and the app keeps the last good check.
+name: Check Army publications
+
+on:
+  schedule:
+    - cron: "47 10 * * *"   # daily, 10:47 UTC
+  workflow_dispatch: {}
+
+permissions:
+  contents: write
+  issues: write
+
+concurrency:
+  group: card-robot
+  cancel-in-progress: false
+
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    timeout-minutes: 60
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+          fetch-depth: 0
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Set up
+        run: |
+          git config --global user.name "pubs-bot"
+          git config --global user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          sudo apt-get install -y -qq poppler-utils > /dev/null
+          if git ls-remote --exit-code origin refs/heads/army-sources > /dev/null; then
+            git worktree add "$RUNNER_TEMP/src" army-sources
+          else
+            git worktree add --detach "$RUNNER_TEMP/src"
+            git -C "$RUNNER_TEMP/src" checkout -q --orphan army-sources
+            git -C "$RUNNER_TEMP/src" read-tree --empty
+            git -C "$RUNNER_TEMP/src" clean -fdxq
+          fi
+      - name: Compare the app with the Army Publishing Directorate
+        run: python scripts/watch_pubs.py
+      - name: Commit if changed
+        run: |
+          git add data/pubs.json
+          if git diff --cached --quiet; then echo "No change."; exit 0; fi
+          git commit -qm "Publication check $(date -u +%F)"
+          git pull --rebase -q origin main
+          git push -q origin HEAD:main
+      - name: Get the text of publications the cards need
+        run: |
+          python scripts/card_bot.py fetch "$RUNNER_TEMP/src" "$RUNNER_TEMP/problems.md"
+          cd "$RUNNER_TEMP/src"
+          git add -A
+          if git diff --cached --quiet; then echo "No change."; exit 0; fi
+          git commit -qm "Sources $(date -u +%F)"
+          git push -q origin HEAD:army-sources
+      - name: Open an issue if something can't be used
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          if [ -f "$RUNNER_TEMP/problems.md" ]; then
+            gh issue create --title "Publications the app can't use ($(date -u +%F))" --body-file "$RUNNER_TEMP/problems.md"
+          fi

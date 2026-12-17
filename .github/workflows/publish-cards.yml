@@ -1,0 +1,61 @@
+# Puts card changes live by itself. The scheduled Claude task pushes its work to a claude/* branch; this job checks every
+# change against the Army's own text (scripts/card_bot.py) and only then adds it to the app.
+# It runs on a timer, not on the push, so it always uses main's copy of the checks and never runs anything from the branch.
+# A refused branch is written to army-sources/refused.json for the next Claude run to fix, and opens an issue.
+name: Publish checked cards
+
+on:
+  schedule:
+    - cron: "17 */3 * * *"   # every 3 hours
+  workflow_dispatch: {}
+
+permissions:
+  contents: write
+  issues: write
+
+concurrency:
+  group: card-robot
+  cancel-in-progress: false
+
+jobs:
+  publish:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+          fetch-depth: 0
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Check the waiting changes
+        run: |
+          git config --global user.name "cards-bot"
+          git config --global user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          touch "$RUNNER_TEMP/done.txt"
+          if ! git ls-remote --exit-code origin army-sources > /dev/null; then echo "No sources yet."; exit 0; fi
+          git worktree add "$RUNNER_TEMP/src" army-sources
+          python scripts/card_bot.py publish "$RUNNER_TEMP/src" "$RUNNER_TEMP/done.txt"
+      - name: Put good changes live
+        run: |
+          if [ ! -s "$RUNNER_TEMP/done.txt" ]; then echo "Nothing to publish."; exit 0; fi
+          node -e 'global.window={};require("./data/content.js");const s=window.STUDY;if(s.cards.length!==s.meta.cards)throw new Error("card count");console.log(s.meta.version,s.cards.length)'
+          git add data/content.js data/card_log.json data/pubs.json sw.js
+          git commit -qm "Cards updated $(date -u +%F)"
+          git pull --rebase -q origin main
+          git push -q origin HEAD:main
+          while read -r b; do git push -q origin --delete "${b#origin/}"; done < "$RUNNER_TEMP/done.txt"
+      - name: Report anything refused
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          cd "$RUNNER_TEMP/src" 2>/dev/null || exit 0
+          git add -A
+          if git diff --cached --quiet; then exit 0; fi
+          git commit -qm "Card check $(date -u +%F)"
+          git push -q origin HEAD:army-sources
+          if [ "$(cat refused.json)" != "{}" ]; then
+            { echo "These card changes did not pass the checks, so the app was not changed. The next Claude run will see this and try again."; echo; echo '```'; head -c 30000 refused.json; echo; echo '```'; } > "$RUNNER_TEMP/refused.md"
+            gh issue create --title "Card changes refused ($(date -u +%F))" --body-file "$RUNNER_TEMP/refused.md"
+          fi

@@ -1,0 +1,11 @@
+{
+ "about": "Public manuals to build new cards from. card_bot.py uses one only if its own pages allow public release.",
+ "wanted": [
+  {"source": "TC 3-21.76", "topic": "Map reading and land navigation: terrain features, map colors, grid coordinates, azimuths, declination, pace count", "cards": 20},
+  {"source": "ATP 4-02.11", "topic": "First aid and Tactical Combat Casualty Care: phases of care, MARCH, tourniquets, bleeding, airway, shock, heat and cold injuries", "cards": 20},
+  {"source": "ATP 4-02.2", "topic": "MEDEVAC: the 9-line request, precedence categories, MEDEVAC versus CASEVAC", "cards": 12},
+  {"source": "FM 3-11", "topic": "CBRN protection: MOPP levels, masking, alarms, individual decontamination", "cards": 12},
+  {"source": "FM 6-99", "topic": "Common reports: SPOTREP and SALUTE, SITREP, and when each is sent", "cards": 6},
+  {"source": "TC 3-22.9", "topic": "M4/M16 basics a board asks: characteristics, cycle of function, weapon safety rules, immediate and remedial action", "cards": 35}
+ ]
+}
