@@ -27,6 +27,7 @@
     "stp21-24": "STP 21-24 is the common tasks for NCOs — Warrior Leader Skills, Levels 2-4. The leader tasks expected as you take charge.",
     "fm7-22": "FM 7-22 is Holistic Health and Fitness (H2F). Know the five readiness domains and the Army's fitness test.",
     "tc7-21-13": "TC 7-21.13, the Soldier's Guide, is the all-around handbook — Army history, customs and courtesies, creeds, ranks, and professionalism. A great place to start.",
+    "fm3-25-26": "Map reading, plotting points, azimuths, terrain features, and finding your way. These come from the 2001 Army manual, because the newer edition isn't open to the public. If your unit teaches something differently, go with your unit.",
     "coc": "The Code of Conduct is six short articles every American service member lives by in combat or captivity. Boards ask for them by number, so learn them word for word."
   };
 
@@ -34,7 +35,7 @@
 
   var CORE_OVERVIEW = "The questions boards ask most, most-asked first. Finish this track and you've covered the core of the board.";
   var CORE_ORDER = ["tc7-21-13", "ar600-8-19", "boardskills", "sit", "personal", "adp6-22", "ar600-20", "atp6-22-1", "ar600-52", "ar27-10", "ar670-1", "pam670-1", "ar600-25", "tc3-21-5", "tc7-22-7", "ar623-3", "ar600-8-22", "ar840-10", "fm7-22",
-    "ar350-1", "weapons", "ar735-5", "adp7-0", "fm7-0", "adp5-0", "atp5-19", "ar530-1", "ar600-85", "coc", "ar608-1", "ar930-4", "ar385-10", "ad2019-33", "brs", "stp21-24", "adp3-0"];
+    "ar350-1", "weapons", "fm3-25-26", "ar735-5", "adp7-0", "fm7-0", "adp5-0", "atp5-19", "ar530-1", "ar600-85", "coc", "ar608-1", "ar930-4", "ar385-10", "ad2019-33", "brs", "stp21-24", "adp3-0"];
 
   // Board 101: what a promotion board is and how it works, from AR 600-8-19 (6 Mar 2026). First track in Learn.
   var B101_OVERVIEW = "Never been to a board? Start here. See what happens in the room and how to answer, then how you get eligible, who sits on the board, how they vote, and how points turn a \"yes\" into stripes.";

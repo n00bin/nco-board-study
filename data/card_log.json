@@ -634,6 +634,211 @@
    ],
    "updated": [],
    "removed": []
+  },
+  {
+   "date": "2026-12-18",
+   "version": "3.81.4",
+   "source": "FM 3-25.26",
+   "added": [
+    {
+     "id": "fm3-25-26-01",
+     "why": "New card: Reading a grid, para 4-6"
+    },
+    {
+     "id": "fm3-25-26-02",
+     "why": "New card: Grid precision, paras 4-5, 4-6"
+    },
+    {
+     "id": "fm3-25-26-03",
+     "why": "New card: Plotting a point, para 4-5a"
+    },
+    {
+     "id": "fm3-25-26-04",
+     "why": "New card: Plotting a point, para 4-5a"
+    },
+    {
+     "id": "fm3-25-26-05",
+     "why": "New card: Plotting a point, para 4-5b"
+    },
+    {
+     "id": "fm3-25-26-06",
+     "why": "New card: Coordinate scale, para 4-5b"
+    },
+    {
+     "id": "fm3-25-26-07",
+     "why": "New card: Writing a grid, para 4-5e"
+    },
+    {
+     "id": "fm3-25-26-08",
+     "why": "New card: Grid square letters, para 4-4b"
+    },
+    {
+     "id": "fm3-25-26-09",
+     "why": "New card: Grid squares, para 4-4c"
+    },
+    {
+     "id": "fm3-25-26-10",
+     "why": "New card: Map colors, para 3-5"
+    },
+    {
+     "id": "fm3-25-26-11",
+     "why": "New card: Map colors, para 3-5b"
+    },
+    {
+     "id": "fm3-25-26-12",
+     "why": "New card: Major terrain features, paras 10-6a, 11-3a"
+    },
+    {
+     "id": "fm3-25-26-13",
+     "why": "New card: Minor terrain features, para 10-6b"
+    },
+    {
+     "id": "fm3-25-26-14",
+     "why": "New card: Supplementary terrain features, para 10-6c"
+    },
+    {
+     "id": "fm3-25-26-15",
+     "why": "New card: Saddle, para 10-6a(2)"
+    },
+    {
+     "id": "fm3-25-26-16",
+     "why": "New card: Hill, para 10-6a(1)"
+    },
+    {
+     "id": "fm3-25-26-17",
+     "why": "New card: Depression, para 10-6a(5)"
+    },
+    {
+     "id": "fm3-25-26-18",
+     "why": "New card: Valley, para 10-6a(3)"
+    },
+    {
+     "id": "fm3-25-26-19",
+     "why": "New card: Draw or spur, para 10-6b"
+    },
+    {
+     "id": "fm3-25-26-20",
+     "why": "New card: Contour lines, para 10-2e"
+    },
+    {
+     "id": "fm3-25-26-21",
+     "why": "New card: Contour interval, paras 3-1l, 10-3"
+    },
+    {
+     "id": "fm3-25-26-22",
+     "why": "New card: Slope, para 10-4"
+    },
+    {
+     "id": "fm3-25-26-23",
+     "why": "New card: Types of slope, para 10-4"
+    },
+    {
+     "id": "fm3-25-26-24",
+     "why": "New card: Hilltop elevation, para 10-3f"
+    },
+    {
+     "id": "fm3-25-26-25",
+     "why": "New card: Map scale, paras 3-1d, 5-1"
+    },
+    {
+     "id": "fm3-25-26-26",
+     "why": "New card: Legend, para 3-1w"
+    },
+    {
+     "id": "fm3-25-26-27",
+     "why": "New card: SOSES, para 10-7b"
+    },
+    {
+     "id": "fm3-25-26-28",
+     "why": "New card: Three norths, para 6-2"
+    },
+    {
+     "id": "fm3-25-26-29",
+     "why": "New card: Azimuth, para 6-3"
+    },
+    {
+     "id": "fm3-25-26-30",
+     "why": "New card: Back azimuth, para 6-3a"
+    },
+    {
+     "id": "fm3-25-26-31",
+     "why": "New card: G-M angle, paras 3-1j, 6-6"
+    },
+    {
+     "id": "fm3-25-26-32",
+     "why": "New card: Converting azimuths, para 6-6e, figures 6-10 to 6-14"
+    },
+    {
+     "id": "fm3-25-26-33",
+     "why": "New card: Protractor, para 6-5b"
+    },
+    {
+     "id": "fm3-25-26-34",
+     "why": "New card: Resection, para 6-8"
+    },
+    {
+     "id": "fm3-25-26-35",
+     "why": "New card: Intersection, para 6-7"
+    },
+    {
+     "id": "fm3-25-26-36",
+     "why": "New card: Modified resection, para 6-9"
+    },
+    {
+     "id": "fm3-25-26-37",
+     "why": "New card: Polar coordinates, para 6-10"
+    },
+    {
+     "id": "fm3-25-26-38",
+     "why": "New card: Orienting the map, para 11-1"
+    },
+    {
+     "id": "fm3-25-26-39",
+     "why": "New card: Lensatic compass, para 9-2"
+    },
+    {
+     "id": "fm3-25-26-40",
+     "why": "New card: Compass techniques, para 9-4"
+    },
+    {
+     "id": "fm3-25-26-41",
+     "why": "New card: Bezel ring, para 9-2b(3)"
+    },
+    {
+     "id": "fm3-25-26-42",
+     "why": "New card: Metal and the compass, para 9-3b"
+    },
+    {
+     "id": "fm3-25-26-43",
+     "why": "New card: Pace count, para 5-3a"
+    },
+    {
+     "id": "fm3-25-26-44",
+     "why": "New card: Pace count changes, para 5-3a(2)"
+    },
+    {
+     "id": "fm3-25-26-45",
+     "why": "New card: Steps of land navigation, para 11-5"
+    },
+    {
+     "id": "fm3-25-26-46",
+     "why": "New card: Navigation methods, para 11-6"
+    },
+    {
+     "id": "fm3-25-26-47",
+     "why": "New card: Handrails, para 11-6b(2)"
+    },
+    {
+     "id": "fm3-25-26-48",
+     "why": "New card: Deliberate offset, para 9-4e"
+    },
+    {
+     "id": "fm3-25-26-49",
+     "why": "New card: Going around an obstacle, para 9-4d"
+    }
+   ],
+   "updated": [],
+   "removed": []
   }
  ],
  "reviewed": {
