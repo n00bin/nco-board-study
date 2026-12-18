@@ -839,6 +839,71 @@
    ],
    "updated": [],
    "removed": []
+  },
+  {
+   "date": "2026-12-18",
+   "version": "3.81.5",
+   "source": "ATP 4-02.2",
+   "added": [
+    {
+     "id": "atp4-02-2-01",
+     "why": "New card on the board topic MEDEVAC versus CASEVAC (ch 1, sec III)"
+    },
+    {
+     "id": "atp4-02-2-02",
+     "why": "New card: when CASEVAC should be used"
+    },
+    {
+     "id": "atp4-02-2-03",
+     "why": "New card: medic or CLS augmentation on CASEVAC"
+    },
+    {
+     "id": "atp4-02-2-04",
+     "why": "New card: categories of evacuation precedence (table 2-1)"
+    },
+    {
+     "id": "atp4-02-2-05",
+     "why": "New card: URGENT precedence and the one-hour standard"
+    },
+    {
+     "id": "atp4-02-2-06",
+     "why": "New card: URGENT-SURG precedence"
+    },
+    {
+     "id": "atp4-02-2-07",
+     "why": "New card: PRIORITY and ROUTINE time standards"
+    },
+    {
+     "id": "atp4-02-2-08",
+     "why": "New card: who assigns precedence and on what basis"
+    },
+    {
+     "id": "atp4-02-2-09",
+     "why": "New card: the nine lines of the MEDEVAC request (table C-1)"
+    },
+    {
+     "id": "atp4-02-2-10",
+     "why": "New card: Line 2 frequency when a request is relayed"
+    },
+    {
+     "id": "atp4-02-2-11",
+     "why": "New card: Line 3 precedence codes and BREAK"
+    },
+    {
+     "id": "atp4-02-2-12",
+     "why": "New card: Line 7 marking color security"
+    },
+    {
+     "id": "atp4-02-2-13",
+     "why": "New card: secure transmission of the 9-line"
+    },
+    {
+     "id": "atp4-02-2-14",
+     "why": "New card: MIST report timing"
+    }
+   ],
+   "updated": [],
+   "removed": []
   }
  ],
  "reviewed": {
