@@ -1,7 +1,9 @@
 {
- "updated": "2026-12-17",
+ "updated": "2026-12-19",
  "newer": {},
- "missing": [],
+ "missing": [
+  "FM 3-25.26"
+ ],
  "directives": [
   "ARMY DIR 2010-10",
   "ARMY DIR 2011-03",
