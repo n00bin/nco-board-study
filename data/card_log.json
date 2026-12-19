@@ -904,6 +904,67 @@
    ],
    "updated": [],
    "removed": []
+  },
+  {
+   "date": "2026-12-19",
+   "version": "3.81.6",
+   "source": "FM 3-11",
+   "added": [
+    {
+     "id": "fm3-11-01",
+     "why": "New card on the three CBRN core functions"
+    },
+    {
+     "id": "fm3-11-02",
+     "why": "New card on the four decontamination principles"
+    },
+    {
+     "id": "fm3-11-03",
+     "why": "New card on the four levels of decontamination"
+    },
+    {
+     "id": "fm3-11-04",
+     "why": "New card on immediate decontamination"
+    },
+    {
+     "id": "fm3-11-05",
+     "why": "New card on operational decontamination"
+    },
+    {
+     "id": "fm3-11-06",
+     "why": "New card on thorough and clearance decontamination"
+    },
+    {
+     "id": "fm3-11-07",
+     "why": "New card on persistent and nonpersistent agents"
+    },
+    {
+     "id": "fm3-11-08",
+     "why": "New card on the types of chemical agents"
+    },
+    {
+     "id": "fm3-11-09",
+     "why": "New card on the CBRN 1 report"
+    },
+    {
+     "id": "fm3-11-10",
+     "why": "New card on the CBRN 3 report"
+    },
+    {
+     "id": "fm3-11-11",
+     "why": "New card on how MOPP 4 degrades performance"
+    },
+    {
+     "id": "fm3-11-12",
+     "why": "New card on how long biological agents last"
+    },
+    {
+     "id": "fm3-11-13",
+     "why": "New card on nuclear weapon effects"
+    }
+   ],
+   "updated": [],
+   "removed": []
   }
  ],
  "reviewed": {
