@@ -965,6 +965,39 @@
    ],
    "updated": [],
    "removed": []
+  },
+  {
+   "date": "2026-12-20",
+   "version": "3.81.7",
+   "source": "FM 6-99",
+   "added": [
+    {
+     "id": "fm6-99-01",
+     "why": "New card: when a SPOTREP is used, from its general instructions"
+    },
+    {
+     "id": "fm6-99-02",
+     "why": "New card: what SALUTE stands for, from the patrol report key and SPOTREP lines"
+    },
+    {
+     "id": "fm6-99-03",
+     "why": "New card: the lines of the SPOTREP format"
+    },
+    {
+     "id": "fm6-99-04",
+     "why": "New card: purpose of the commander's SITREP, with the unit SITREP as a follow-up"
+    },
+    {
+     "id": "fm6-99-05",
+     "why": "New card: when a SPOTREP is sent compared with a SITREP"
+    },
+    {
+     "id": "fm6-99-06",
+     "why": "New card: the three parts of every voice report and the acknowledgement"
+    }
+   ],
+   "updated": [],
+   "removed": []
   }
  ],
  "reviewed": {
