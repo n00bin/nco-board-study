@@ -998,6 +998,71 @@
    ],
    "updated": [],
    "removed": []
+  },
+  {
+   "date": "2026-12-21",
+   "version": "3.81.8",
+   "source": "TC 3-22.9",
+   "added": [
+    {
+     "id": "weapons-m4-22",
+     "why": "New card: the four rules of firearms safety, paras 1-6 to 1-14"
+    },
+    {
+     "id": "weapons-m4-23",
+     "why": "New card: Rule 3 and the trigger finger as the primary safety"
+    },
+    {
+     "id": "weapons-m4-24",
+     "why": "New card: the Soldier is the most important safety feature"
+    },
+    {
+     "id": "weapons-m4-25",
+     "why": "New card: Rule 4, responsibility for every round"
+    },
+    {
+     "id": "weapons-m4-26",
+     "why": "New card: the three components of safe weapons handling"
+    },
+    {
+     "id": "weapons-m4-27",
+     "why": "New card: the bolt catch"
+    },
+    {
+     "id": "weapons-m4-28",
+     "why": "New card: model differences from table 2-1"
+    },
+    {
+     "id": "weapons-m4-29",
+     "why": "New card: locking happens with chambering"
+    },
+    {
+     "id": "weapons-m4-30",
+     "why": "New card: the three methods of cooling"
+    },
+    {
+     "id": "weapons-m4-31",
+     "why": "New card: definition of a malfunction"
+    },
+    {
+     "id": "weapons-m4-32",
+     "why": "New card: the malfunctions that need remedial action"
+    },
+    {
+     "id": "weapons-m4-33",
+     "why": "New card: two cycles of immediate action before remedial action"
+    },
+    {
+     "id": "weapons-m4-34",
+     "why": "New card: what to do when the weapon stops in combat"
+    },
+    {
+     "id": "weapons-m4-35",
+     "why": "New card: cook-off and the 10-second rule"
+    }
+   ],
+   "updated": [],
+   "removed": []
   }
  ],
  "reviewed": {
