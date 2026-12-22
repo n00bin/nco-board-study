@@ -1,0 +1,912 @@
+Headquarters
+Department of the Army
+Washington, DC
+21 December 2026
+
+*Army Regulation
+600–8–104
+21 December 2026
+Personnel–General
+
+Army Military Human Resource Records Management
+
+History. This publication is a mandated revision. The portions affected by this mandated revision are listed in the summary of change.
+Authorities. This regulation prescribes policies governing the Army Military Human Resource Records Management Program in
+accordance with DoDI 1336.08.
+Applicability. This regulation applies to the Regular Army, the Army National Guard/Army National Guard of the United States, and
+the U.S. Army Reserve, unless otherwise stated.
+Proponent and exception authority. The proponent of this regulation is the Deputy Chief of Staff, G –1. The proponent has the
+authority to approve exceptions or waivers to this regulation that are consistent with controlling law and regulations. The Deputy Chief
+of Staff, G –1 has delegated this approval authority to the Commanding General, Human Resources Command, who may further
+delegate this authority to a division chief, Human Resources Command, in the rank of colonel or civilian grade equivalent. Activities
+may request a waiver to this regulation by providing justification that includes a full analysis of the expected benefits and must include
+formal review by the activity’s senior legal officer. All waiver requests will be endorsed by the commander or senior leader of the
+requesting activity and forwarded through their higher headquarters to the policy proponent. Refer to AR 25–30 for specific requirements.
+Army internal control process. This regulation contains internal control provisions in accordance with AR 11–2 and identifies key
+internal controls that must be evaluated (see app B).
+Suggested improvements. Users are invited to send comments and suggested improvements on DA Form 2028 (Recommended
+Changes to Publications and Blank Forms) directly to the Commander, U.S. Army Human Resources Command (AHRC –PDR–R), at
+usarmy.knox.hrc.mbx.tagd-aced-apt@army.mil.
+Distribution. This regulation is available in electronic media only and is intended for the Regular Army, the Army National Guard/Army
+National Guard of the United States, and the U.S. Army Reserve.
+
+*This regulation supersedes AR 600–8–104, dated 29 June 2023.
+
+AR 600–8–104 • 21 December 2026
+
+UNCLASSIFIED
+
+Summary of Change
+AR 600 –8 – 104
+Army Military Human Resource Records Management
+This mandated revision, dated 21 December 2026—
+•
+
+Changes U.S. Army Training and Doctrine Command to U.S. Army Transformation and Training
+Command (para 1– 13).
+
+•
+
+Incorporates guidance from Army Directive 2024 – 05, Aggregating and Reporting Soldier Race and
+Ethnicity Data, dated 10 Jun 2024 (para 3–4b).
+
+•
+
+Incorporates guidance from Army Directive 2023 –06, Army Basic Needs Allowance Program, dated 27
+Feb 2023 (3–8f).
+
+Contents (Listed by chapter and page number)
+Summary of Change
+Chapter 1
+Introduction, page 1
+Chapter 2
+Access to the Interactive Personnel Electronic Records Management System, page 4
+Chapter 3
+Army Military Human Resource Records Management Program, page 9
+Chapter 4
+Management of Additional Folders in the Interactive Personnel Electronic Records Management
+System, page 14
+Chapter 5
+Classified Army Military Human Resource Records, page 15
+Appendixes
+A. References, page 17
+B. Internal Control Evaluation Process, page 18
+Table List
+Table 3 –1: Official military personnel file folders in the Army Military Human Resource Record, page 13
+Table 4 –1: Army Military Human Resource Record (non-official military personnel file) folders, page 15
+Figure List
+Figure 2– 1: Privacy Act, page 6
+Glossary of Terms
+
+AR 600–8–104 • 21 December 2026
+
+i
+
+Chapter 1
+Introduction
+Section I
+Overview
+1–1. Purpose
+This regulation prescribes Army policy and procedure for the creation, utilization, administration, maintenance, and disposition of the Army Military Human Resource Record (AMHRR).
+1–2. References, forms, and explanation of abbreviations
+See appendix A. The abbreviations, brevity codes, and acronyms (ABCAs) used in this electronic publication are defined when you hover over them. All ABCAs are listed in the ABCA directory located at
+https://armypubs.army.mil/.
+1–3. Associated publications
+This section contains no entries.
+1–4. Responsibilities
+Responsibilities are listed in section II of chapter 1.
+1–5. Records management (recordkeeping) requirements
+The records management requirements for all record numbers, forms, and reports required by this publication are prescribed in AR 25 –400 –2. Approved Army records control schedules are available on the
+National Archives and Records Administration website at https://www.archives.gov/records-mgmt/rcs. Retention schedules for Army users are located on the Records Management Division SharePoint Site at
+https://armyeitaas.sharepoint-mil.us/sites/hqda-cio-ises-rmz/sitepages/director-army-recordsmanagement-directorate.aspx. Refer to AR 25– 400– 2 for detailed records management requirements.
+1–6. Statutory and regulatory requirements
+a. Title 44, United States Code (USC), Chapters 29, 31, and 33 (44 USC Chapters 29, 31, and 33).
+b. The Privacy Act of 1974 (5 USC 552a).
+c. Department of Defense Instruction (DoDI) 5015.02.
+d. DoDI 1336.08.
+1–7. Army Military Human Resource Record purpose
+The naming convention AMHRR is an umbrella term encompassing human resource (HR) records for
+Soldiers, retirees, veterans, and deceased personnel. The AMHRR contains military service-specific information related to a Soldier’s career and includes, but is not limited to, the official military personnel file
+(OMPF), finance related documents, and non-service related documents deemed necessary to store by
+the Army.
+a. The AMHRR is archived in the interactive Personnel Electronic Records Management System (iPERMS) and the interactive Personnel Electronic Records Management System - Secure (iPERMS-S)
+which have been identified as records management applications for the Army.
+(1) The AMHRR is the historical and authoritative source for authentication of veteran or service related benefits, entitlements, and services.
+(2) There is no maximum number of documents allowed for filing in the AMHRR.
+(3) There are documents in the AMHRR that reside outside of the OMPF and are not part of the permanent record that is transferred to the National Archives and Records Administration (NARA).
+(4) The folder structure of the non-OMPF folders within the AMHRR are described in table 4– 1.
+(5) Non-OMPF documents within the AMHRR assist the Army in preserving valid information on a Soldier for a specific period of time. Upon expiration, documents contained in these folders will be purged
+and documented on system audit logs.
+
+AR 600–8–104 • 21 December 2026
+
+1
+
+b. The OMPF is defined as permanent documentation within the AMHRR that documents facts related
+to a Soldier during the course of his or her entire Army career, from time of accession into the Army until
+final separation, discharge, or retirement.
+(1) The purpose of the OMPF is to preserve permanent documents pertaining to enlistment, appointment, duty stations, assignments, training, civilian and military education, qualifications, performance,
+awards, medals, disciplinary actions, insurance, emergency data, separation, retirement, casualty, and
+any other personnel actions.
+(2) The OMPF remains in Army control for 62 years from a Soldier’s final separation date. At the end of
+62 years, the OMPF is transferred to the control of NARA as a public record.
+(3) The folder structure in the OMPF is described in table 3– 1.
+c. This regulation is the prescribing authority for filing documents in the AMHRR. If documents are
+identified by policy proponents as necessary additions to the AMHRR, DA Form 2028 will be submitted to
+the official records custodian (ORC) for approval and integration.
+1–8. Official records custodian purpose
+The ORC for Regular Army and U.S. Army Reserve (USAR) is the Chief, U.S. Army Human Resources
+Command (HRC) Army Personnel Records Division. The ORC for the Army National Guard (ARNG) is
+the Chief, Personnel Division (ARNG – HRP). The ORC is to serve as the authoritative source for record
+and document filing into iPERMS and iPERMS-S while facilitating document transmission and storage
+from various field locations and systems into the AMHRR.
+1–9. Records manager purpose
+Records managers (RMs) are the directors of servicing military personnel divisions, battalion or brigade
+adjutants (S1s), human resources noncommissioned officers, Army Reserve administrators, unit administrative technicians, chiefs of Reserve personnel action centers, or any other HR professional authorized
+to service the AMHRR, regardless of component. RMs conduct personnel record reviews and upload Soldier documents to iPERMS within 20 duty days of the document being produced and associated actions
+completed. The RM is the designated liaison for communicating to the ORC updates and changes to Soldier records.
+Section II
+Responsibilities
+1–10. Chief, National Guard Bureau
+The CNGB, or designee, will—
+a. Assist, in conjunction with Commanding General (CG), HRC, the Assistant Secretary of the Army for
+Manpower and Reserve Affairs (ASA (M&RA)) on the development of policy to support the statutory and
+Department of Defense (DoD) directed goals, objectives, and requirements of the AMHRR and its management program.
+b. Recommend National Guard policy changes to ASA (M&RA) via CG, HRC regarding the AMHRR
+and provide oversight to ensure compliance with the provisions of this regulation and associated DoD policy.
+c. Communicate with State adjutants general and coordinate with them to ensure their assistance in
+monitoring and administering the AMHRR and its management program and also ensure State adjutants
+general are aware they may provide specified AMHRR documents to State archives in conformance with
+State statutes.
+1–11. Deputy Chief of Staff, G –1
+The DCS, G –1 provides advice and assistance to the ASA (M&RA) in the development of personnel policies, rules, and procedures relating to the AMHRR. The DCS, G – 1 delegates this responsibility, to include exceptions to policy, to the CG, HRC. The DCS, G –1 will ensure—
+a. The CG, HRC will—
+(1) Act as the lead agency for the Secretary of the Army and be responsible for advising the DCS, G –1
+and ASA (M&RA) on the development of policy to support the statutory and DoD directed goals, objectives, and requirements for the AMHRR Management Program.
+
+AR 600–8–104 • 21 December 2026
+
+2
+
+(2) Ensure the operational efficiency of iPERMS and iPERMS-S.
+b. Ensure the Director, Adjutant General Directorate, HRC will act as the executing agent for advising
+on the development or change of policies and procedures to support the AMHRR and its management
+program.
+c. Ensure the Chief, Army Personnel Records Division serves as the Army’s personnel record custodian with authority pertaining to all Regular Army and USAR Soldiers, retired Soldiers, and Army veterans
+whose records are stored in iPERMS, iPERMS-S, and at the National Personnel Records Center (NPRC).
+This authority may not be further delegated. The delegation of this authority does not affect the ARNG
+personnel record custodian responsibilities in paragraph 1 –10. The ORC has responsibility for all AMHRRs for Soldiers discharged, retired, or deceased while in service stored in iPERMS or at NPRC (see
+para 1 – 8). All hardcopy Army personnel records for Soldiers discharged, retired, or deceased while in
+service, prior to 1 October 2002, are stored at the NPRC for 62 years after Soldier’s separation, retirement, or deceased while in service. Records for Soldiers discharged, retired, or deceased while in service, after 30 September 2002, are stored in iPERMS for 62 years after Soldier’s separation, retirement,
+or deceased while in service. Upon the 63rd year, records are transferred to the responsibility of NARA as
+a public record. At a minimum, ORC is also responsible for—
+(1) Processing and indexing documents received from RMs and other sources in accordance with
+standard operating procedures and paragraph 3– 3. ORCs have the authority to delegate responsibility for
+indexing to RMs.
+(2) Providing HR support to RMs and Soldiers regarding the AMHRR and subsequent documents
+stored in or uploaded to iPERMS or iPERMS-S.
+(3) Advising the CG, HRC on the development of policy related to the AMHRR.
+(4) Developing and executing training for RMs and internal staff to ensure updated processes, procedures, and guidelines are implemented in daily operations.
+(5) Providing user support to RMs.
+(6) Managing content on digital sources of information to ensure that the most accurate information is
+available and provided to RMs and Soldiers.
+(7) Managing the access control program and granting access to iPERMS and iPERMS-S in accordance with procedures outlined in section II of chapter 2 and in chapter 5 respectively.
+(8) Resolving duplicate, inverted, erroneous, fraudulent, or incorrectly filed documents.
+d. Ensure RMs—
+(1) Establish a business process, in coordination with unit commander, to conduct personnel record
+reviews as required in paragraph 3– 8.
+(2) Contact Chief of Army Personnel Records Division, HRC for questions regarding records processing into iPERMS and technical guidance. Information regarding the AMHRR is available at
+https://www.hrc.army.mil/content/10742. ARNG Soldiers contact the State headquarters for assistance.
+(3) Ensure that all required documents are uploaded to iPERMS or iPERMS-S within 20 duty days of
+the document being produced and associated actions completed. Verify documents that were uploaded
+were received by iPERMS and filed in the AMHRR in accordance with this regulation. Requirements for
+uploading classified documents to iPERMS-S can be found in paragraph 5 –2.
+(4) Assist Soldiers in obtaining a copy of their AMHRR for personal use as part of their final out-processing upon separation or retirement from their component.
+(5) Follow local management control and safeguarding procedures. RMs are not authorized to release
+records to third parties.
+(6) Follow and comply with Federal law and records management guidelines prohibiting unauthorized
+removal, mutilation, destruction, or falsification of documents, which is punishable under 18 USC Chapter
+25 and 18 USC Chapter 101. Terms are as follows:
+(a) Removal. Attempting to solicit another iPERMS user to remove a legitimate document.
+(b) Mutilation. Changing the appearance or function of the document.
+(c) Destruction. Physically destroying a document required, but not currently contained, in a Soldier’s
+AMHRR.
+(d) Falsification. Altering, changing, or forging the document for the purpose of misleading or misrepresenting the document.
+(e) Self-service. RMs will not upload their own AMHRR documents.
+(7) Further mandatory RM responsibilities are prescribed in DA Pam 600 – 8– 104.
+
+AR 600–8–104 • 21 December 2026
+
+3
+
+e. Advise on the development of policies that ensure all Soldiers, regardless of component, know they
+are responsible for updating their individual AMHRR. Soldiers must keep their personnel records updated
+at all times by routinely reviewing their record online. Soldiers are encouraged to maintain original copies
+of all documents submitted to the AMHRR. At a minimum, these policies will ensure Soldiers—
+(1) Review the record brief, also known as the enlisted record brief or the officer record brief, as applicable, all pay entitlements, and AMHRR, at least annually with their designated RM as required in paragraph 3– 8, to ensure the record is accurate and contains all required documents.
+(2) Contact their RM for guidance or questions regarding the AMHRR or to upload required documents
+to the AMHRR.
+(3) Engage their chain of command or noncommissioned officer support channel for assistance and
+guidance, as needed.
+(4) Obtain a copy of their AMHRR as part of their final out-processing upon separation or retirement
+from their component at https://iperms.hrc.army.mil.
+(5) Once separated from any component of the Army, ensure discharged or retired Soldiers are aware
+they can obtain access to their personal AMHRR by logging into the HRC record portal at
+https://www.hrcapps.army.mil/portal/ with a Department of Defense Self-Service (DS) logon. DS logon
+can be obtained at https://www.dmdc.osd.mil/identitymanagement/app/.
+(6) Know their responsibilities as prescribed in DA Pam 600– 8 –104.
+1–12. Chief, Army Reserve
+In conjunction with the CG, HRC, the CAR will advise the DCS, G –1 on the development of policy to support the statutory and DoD directed goals, objectives, and requirements of the AMHRR and its management program. The CAR, or his/her designee, will recommend USAR policy changes regarding the
+AMHRR and provide oversight to ensure compliance with the provisions of this regulation and associated
+DoD policy.
+1–13. Commanding General, U.S. Army Transformation and Training Command
+The CG, U.S. Army Transformation and Training Command, through the Commandant, Adjutant General
+School, will ensure the development and dissemination of training products that incorporate the provisions of this regulation and DA Pam 600 – 8– 104.
+1–14. Commanders, Army commands, Army service component commands, and direct reporting
+units
+The commanders of all Army commands, Army service component commands, direct reporting units, and
+agency directors will monitor and assist in the administration of the AMHRR and its management program
+to ensure compliance with policies and mandated tasks established by this regulation. Commander responsibilities are prescribed in DA Pam 600 –8 – 104.
+
+Chapter 2
+Access to the Interactive Personnel Electronic Records Management System
+Section I
+Access Policy and Privacy Act
+2–1. Access policy
+This chapter prescribes Army policy for granting levels of access to records within iPERMS.
+2–2. Privacy Act
+Information and records contained in iPERMS and iPERMS-S are governed by the Privacy Act of 1974
+and AR 25– 22. The Privacy Act Statement in figure 2 –1 identifies the information that will be used to verify an authorized official and information used to manage Soldier records in iPERMS and iPERMS-S.
+a. Authorized ORCs, RMs, authorized officials, or anyone else granted access to iPERMS and iPERMS-S will adhere to the Privacy Act of 1974 and AR 25 –22 to safeguard the privacy of current and former Soldiers.
+
+AR 600–8–104 • 21 December 2026
+
+4
+
+b. No person is entitled or authorized to obtain or possess information contained in a Soldier’s record
+solely by virtue of position. Records in iPERMS and iPERMS-S contain protected information and will only
+be made available to authorized and verified personnel, as required, in the performance of official duties.
+c. Records contained in iPERMS and iPERMS-S may be designated “Controlled Unclassified Information” or “Classified” and will be protected to prevent unauthorized access or disclosure.
+
+AR 600–8–104 • 21 December 2026
+
+5
+
+Figure 2–1. Privacy Act
+
+Section II
+Interactive Personnel Electronic Records Management System Access and Use
+2–3. Official records custodians designated as access control managers
+
+AR 600–8–104 • 21 December 2026
+
+6
+
+ORCs, as defined in paragraph 1– 7, are further designated as access control managers. Designated official records custodians-access control managers (ORC–ACMs) are responsible for granting iPERMS access to authorized RMs of individuals with records contained in iPERMS.
+a. The ORC–ACMs are responsible for granting access to Soldier records based on an official need to
+know and when related to the fulfillment of official duties. The access or permission to view Soldier records will only be granted to complete an official mission.
+b. ORC–ACMs are responsible for adhering to the procedural guidance and policy for granting access
+to iPERMS as set forth in this regulation, Army Directives, and associated military personnel messages.
+c. The ORC – ACM must ensure that RMs, authorized officials, and anyone else requesting access to
+iPERMS follow the process for obtaining access to the system and subsequent folder permissions as outlined in paragraph 2– 8a(2).
+d. The ORC– ACM and domain managers are responsible for verifying the identity of individuals requesting access to iPERMS.
+e. The ORC– ACM will restrict access by removing the role or rule at the expiration date of access of
+the current request or at the authorized period if an updated access request has not been submitted,
+whichever comes earlier.
+f. The ORC– ACM has the authority to deny requests, in part or in full, or remove access. Denied requests will be returned to the requestor with an explanation for denial.
+2–4. Misuse of personally identifiable information
+The personally identifiable information (PII) contained in iPERMS is not for public use or access. All functions or actions in iPERMS are tracked by audit logs and can be made available to management upon an
+official request; audit logs cannot be provided for the purpose of monitoring routine access. Unauthorized
+disclosure of PII and viewing a Soldier’s AMHRR for other than official purposes are violations of the Privacy Act that may subject users to civil and criminal penalties. Soldiers that suspect unauthorized use or
+viewing of their records can request an investigation through their chain of command or local inspector
+general. Misuse of PII is a violation of access and can result in removal of iPERMS access. Examples of
+PII violations are—
+a. Viewing or downloading a Soldier’s AMHRR without a mission requirement (for example, public notoriety or curiosity).
+b. Accessing PII for the purpose of identity theft or other criminal misuse.
+2–5. Supervisors
+Supervisors of personnel granted access to iPERMS are responsible for reinforcing iPERMS access policies to subordinate personnel. Supervisors will notify the ORC – ACM when a subordinate no longer requires a current level of access as a result of change in duty position, status, or responsibility. A user
+must reapply for access when assigned to a new duty position.
+2–6. Access guide
+The following personnel are authorized to access the identified folders within the AMHRR.
+a. Soldiers are authorized access to their complete record (all folders) without restrictions.
+b. Commanders and RMs are authorized standard access to personnel records in iPERMS. Standard
+access is defined as the ability to view the following folders in iPERMS for the units within their assigned
+command structure: service, performance (minus evaluations), flight, deployment/mobilization, finance,
+administrative, and records review. Access to the following folders will not be granted: evaluations, restricted, medical, finance restricted, combat-related special compensation (CRSC), and DA photo.
+c. Access for users (to include DA-level users) requesting non-standard access will be granted at the
+discretion of the ORC– ACM based on duty position, mission, and need to know. Non-standard access is
+defined as the ability to view populations outside of the user’s command structure or access to non-standard folders.
+d. Personnel requesting access to general officers’ AMHRRs must request approval from the Chief,
+General Officer Management Branch. For the ARNG, CNGB will ensure State domain managers grant
+permission with concurrence from the appropriate offices to include the State military personnel office.
+e. Although not a routine procedure, the restricted folder may be released to personnel at the DA-level
+for the purposes of career management and retention decisions. This includes, but is not limited to, DAlevel boards as authorized by HQDA Policy Notice 600 –2 or directed by DCS, G– 1.
+
+AR 600–8–104 • 21 December 2026
+
+7
+
+f. Chief, U.S. Army HRC Army Personnel Records Division and the ARNG Chief, Personnel Division
+are authorized to review the restricted folder and all evaluations as directed by the Secretary of the Army
+to ensure the Army’s interests are safeguarded when screening a Soldier for suitability for selection and
+assignment to positions of leadership, trust, and responsibility and to prevent inappropriate reassignment,
+appointment, or promotion. CG, HRC will support the CNGB in screenings for ARNG/Army National
+Guard of the United States Soldiers. The following selections include consideration of restricted folder
+content:
+(1) Selection for consideration as the Sergeant Major of the Army.
+(2) Selection for appointment to a general officer-level command sergeant major assignment.
+(3) Selection for promotion to colonel.
+(4) Selection for battalion or brigade command or key-billet.
+(5) Selection for appointment to brigade-level command sergeant major assignments.
+(6) Selection for initial appointment to command sergeant major.
+(7) Selection for attendance to the U.S. Army Sergeants Major Course.
+(8) Sexual harassment and assault response and prevention (SHARP) professionals, including program managers, sexual assault response coordinators, and SHARP victim advocates.
+(9) Training cadre, including Reserve Officers’ Training Corps cadre, service school cadre, and drill
+sergeants.
+(10) Recruiting cadre.
+(11) Officers commissioned by the following: Superintendent, United States Military Academy; Commander, U.S. Army Cadet Command; and Commander, 3 – 11 Infantry (Officer Candidate School).
+(12) Equal opportunity advisor nominees.
+(13) DA Noncommissioned Officer and Soldier of the Year Candidates.
+(14) Selection as an enlisted aide.
+2–7. Access for first-party requestors
+First-party requestors are defined as individuals to whom the records pertain, including Soldiers in the following categories: Regular Army, USAR, ARNG, retired, discharged, or veteran. Soldiers may access information in their iPERMS file at any time after accession into the Army. Access to the individual record in
+iPERMS is automatic upon accession. Current serving Soldiers are authorized to download and make
+copies of their AMHRR at https://iperms.hrc.army.mil.
+2–8. Access for third-party requestors and routine users
+The following definitions and policies apply to access inquiries made by those with an official need to
+know, third-party requestors, and routine users.
+a. Soldiers, DA Civilians, or contractors authorized to perform routine records maintenance, process
+personnel actions, or perform other personnel management functions, or with an official need to know information found in the AMHRR are not considered third-party requestors.
+(1) All Soldiers or DA Civilians performing personnel management with an official need to know information found in the AMHRR will submit DD Form 2875 (System Authorization Access Request (SAAR)).
+Investigating officers needing access to specific records will refer to paragraphs 2– 10 and 2– 11.
+(2) Requests for iPERMS access will be submitted to the ORC – ACM using DD Form 2875. Military supervisors must be in the grade of sergeant first class or above. Civilian supervisors must be a general
+schedule (GS)-11 equivalent or above. Requests for access to the restricted folder must be signed by a
+colonel or GS –14.
+(3) Detailed instructions on obtaining iPERMS access are available in DA Pam 600– 8– 104.
+b. Third-party requestors are defined as persons requesting records who are not the Soldier to whom
+the record pertains and who are not Soldiers, DA Civilians, or contractors with an official need for access
+to the record.
+c. Routine uses are defined as the use of a record that is compatible with the purpose for which the
+information was collected and maintained by DA. The routine use must be included in the system of records notice published in the Federal Register. Personnel subject to this regulation can request access for
+a routine use through the Defense Personnel Records Information Retrieval System at
+https://www.dpris.dod.mil/.
+
+AR 600–8–104 • 21 December 2026
+
+8
+
+2–9. Access request appeals
+Access related appeals are addressed at the ORC – ACM level. Appeals not resolved at this level are forwarded to the ORC for final decision.
+2–10. Release of information for Regular Army and U.S. Army Reserve
+The following policies apply to special inquiries from investigating officers requesting copies of a Soldier’s
+record. Judge Advocates and inspector general officers must request access to iPERMS for the purposes
+of viewing records as outlined in paragraph 2 – 8. AR 15– 6 investigating officers will submit a written request on official letterhead to usarmy.knox.hrc.mbx.perms-records@mail.mil. Requests will include justification, Soldier’s first and last name, and complete (social security number) SSN. AR 15– 6 investigating
+officers will also include appointment orders. Only requests regarding a specific investigation will be considered.
+2–11. Release of information for National Guard Bureau
+The following policies apply to special inquiries from investigating officers requesting copies of or access
+to a Soldier’s record.
+a. Judge Advocates, inspector general officers, and AR 15 –6 investigating officers will submit a written
+request to the appropriate State records custodian. At a minimum, requests will include justification, Soldier’s first and last name, and complete SSN. AR 15 – 6 investigating officers will also include appointment
+orders.
+b. Investigators external to the Army will submit a request to the appropriate State Freedom of Information Act (FOIA) representative. ARNG FOIA requests can be submitted to ngb.foia@mail.mil.
+2–12. Further access and use
+Further mandatory procedures for access and use are prescribed in DA Pam 600– 8– 104.
+
+Chapter 3
+Army Military Human Resource Records Management Program
+3–1. Overview
+The AMHRR Management Program is an essential military personnel information management program.
+The program outlines responsibilities for the archiving of information required for filing in the AMHRR.
+Personnel information and documents that comprise the AMHRR are processed into iPERMS and iPERMS-S for storage and future use. Mandatory procedures for the composition of the AMHRR and timelines for document retention are prescribed in DA Pam 600– 8 –104.
+3–2. Official records custodian responsibilities
+The ORCs have the responsibility to maintain the AMHRR as an official Government record in iPERMS
+and iPERMS-S and to create and maintain the AMHRR Management Program. The AMHRR Management Program outlines, at a minimum—
+a. Existing policy and responsibility for AMHRR management and processing in accordance with authority outlined in chapter 1.
+b. Procedures for AMHRR life cycle management, including the creation, maintenance, use, and disposition of the AMHRR in accordance with 44 USC Chapter 29 and 44 USC Chapter 31.
+c. Procedures for implementing and monitoring the AMHRR life cycle management.
+d. Procedures for protecting personal information in accordance with the Privacy Act of 1974 and AR
+25– 22.
+e. Procedures for ensuring that information and documents stored in the AMHRR are legally maintained and protected as an official Government record.
+f. Additional ORC responsibilities are prescribed in DA Pam 600– 8 –104.
+3–3. Documents required for filing in the Army Military Human Resource Record or Interactive
+Personnel Electronic Records Management System
+The list of documents required for filing in the AMHRR will be updated regularly and found in DA Pam
+600 –8 – 104.
+
+AR 600–8–104 • 21 December 2026
+
+9
+
+a. Rapid policy changes affect the filing of documents in the AMHRR. The ORC is responsible for reviewing and validating the documents required for filing in the AMHRR. If documents are identified by proponents as necessary additions or deprecations to the AMHRR, DA Form 2028 will be submitted to the
+ORC for approval and integration. Document additions, removals, or changes to existing filing instructions
+will be highlighted.
+b. Documents required for filing in the AMHRR are submitted to iPERMS via web upload or direct fed
+via system-to-system interfaces. Web upload is the manual process used by RMs to upload and send
+documents to iPERMS. All documents not currently filed in the AMHRR will be uploaded to iPERMS by
+the office responsible for completing the action, unless they are direct fed. Documents will be uploaded
+within 20 duty days of the document being produced and associated actions completed.
+c. Documents required for filing will be periodically reviewed by the ORC to identify documents no
+longer required for filing in the AMHRR. Documents are removed from the required document list when
+they become obsolete or are no longer required for filing in the AMHRR (deprecated). A document
+properly filed in the AMHRR based on previous requirements is considered to be permanently filed and
+cannot be removed unless it meets the criteria listed in paragraph 3 – 7. However, the ORC has the authority to rename already filed documents at their discretion. A list of deprecated documents is available
+at https://iperms.hrc.army.mil/.
+3–4. Creation of the Army Military Human Resource Record
+The creation of the AMHRR as the authoritative HR record is comprised of two parts: capturing source
+documents and entering the corresponding data required to create an electronic Soldier record in the appropriate Army HR systems.
+a. Part 1. Capturing source documents. Source documents must be validated by a Government employee in accordance with the policy of the document prior to entering data and uploading the document
+to iPERMS. Source documents are required to be sent to iPERMS for permanent filing in the AMHRR
+within 20 duty days of the documents being generated. Any authoritative accession documents required
+in the AMHRR will not be destroyed if they have not been validated as present and legible in iPERMS.
+Source documents used to initiate the AMHRR include contracts (see glossary for definition) documenting
+entry, re-entry, commission, and appointment into any component or grade of the Army, whichever is earliest; eligibilities for military service; and documents validating identity. This includes, but is not limited to
+the following:
+(1) Initial identity documentation such as birth certificate, social security card, or other legal documents
+proving identity.
+(2) Initial Oath of Enlistment and contract into any component of the Army.
+(3) Initial Oath of Enlistment and signed contracts into the programs for U.S. Military Academy and Reserve Officers’ Training Corps cadets.
+(4) The enlistment contract of persons identified for follow-on training with the Officer Candidate
+School and Warrant Officer Candidate School.
+(5) The first signed contract of any person on a path to direct commission.
+b. Part 2. Entering corresponding data. The Integrated Personnel and Pay System–Army (IPPS – A) is
+the system of record for military HR for the Army and the primary repository for Army Personnel Systems
+(APS) data. Soldier information is captured in the system of record. Source documents will be used to establish required HR data at point of accession. Examples include, but are not limited to, name, SSN, birth
+date, accession dates, race and ethnic data. Army race and ethnic data will be maintained in the APS
+system of records. Army personnel will retrieve Soldier race and ethnic data from the APS system of records using the IPPS– A. No other source of Army race and ethnic data is authoritative. Soldiers will use
+the IPPS –A to validate their racial and ethnic identification annually.
+3–5. Accession and retention documents in the Army Military Human Resource Record
+All previous records of prior military service will be used to consolidate the AMHRR. The AMHRR will include all documentation reflecting commitment by the Government to the individual, commitment by the
+individual to the Government, and changes in commitment; documentation reflecting statutory and policy
+eligibility or waived eligibility requirements at time of contract; and documentation required to validate eligibility to enlist or appoint. Each document will be submitted to iPERMS once signed by all signatories (for
+example, not held until graduation or appointment for cadets and officer candidates). Pre-dated and post-
+
+AR 600–8–104 • 21 December 2026
+
+10
+
+dated signatures are not authorized on accession and retention documents and, in most cases, constitute
+a legal infraction or nullify the intended validation.
+3–6. Storage location of the official military personnel file and the Army Military Human Resource
+Record
+a. OMPF records pertaining to a Soldier currently serving, discharged, retired, or deceased while in
+service on or after 1 October 2002 are maintained in iPERMS. Official information and documents stored
+in the OMPF or other previously authorized files prior to 1 October 2002 are maintained at the NPRC in
+St. Louis, Missouri, and are in paper or microfiche format. Records belonging to individuals experiencing
+a break in service on or prior to the 1 October 2002 timeframe may have a paper, microfiche, and iPERMS record. Records maintained at NPRC are located at https://www.archives.gov/st-louis/.
+b. The AMHRR, excluding the OMPF, is a collection of nonpermanent documents with various retention periods. These documents are stored in iPERMS until the end of the retention period; they will not be
+transferred to the NPRC.
+3–7. Authority for filing or removing documents in the Army Military Human Resource Record
+folders
+Only documents pertaining to a Soldier’s military career per paragraph 3 –3 will be filed in the AMHRR. No
+more than one copy of a document will be uploaded into the AMHRR, although a document may be
+viewed from different folders within iPERMS. Once properly filed in the AMHRR (as defined in table 3– 1),
+the document will not be removed from the record unless directed by one of the following:
+a. Boards of the Army Review Boards Agency such as the Army Board for Correction of Military Records, Army Discharge Review Board, DA Suitability Evaluation Board, Army Special Review Board, or the
+Army Physical Disability Appeal Board.
+b. The U.S. Army Physical Disability Agency for approval of physical evaluation board documents or
+modifications to those documents by the U.S. Army Physical Disability Agency or higher level board authorities.
+c. The Chief, Appeals and Corrections Section of the Evaluations, Selections, and Promotions Division.
+d. The ORC for the following reasons:
+(1) Administrative purposes; this includes, but is not limited to deleting or moving mistakenly filed documents.
+(2) A document was never authorized for filing in the AMHRR.
+(3) A corrected copy of an already filed document may be added to the record at the discretion of the
+ORC; however, this does not require the original document be deleted.
+e. Upon end of retention period for nonpermanent documents contained in table 4– 1 folder structure.
+3–8. Review of the personnel record within the Army Military Human Resource Record
+A Soldier’s personnel record includes documents that support entries on the appropriate record brief and
+all key supporting documents for pay entitlements. Commanders, Soldiers, and HR providers must take
+deliberate steps to ensure the accuracy of Soldier records as they have a significant impact on Army promotion and selection boards, assignment opportunities, and financial audit readiness for the Army.
+a. Commanders have the following responsibilities regarding the record review process:
+(1) Ensure RMs have established business processes that enable the completion of the AMHRR record review as required in paragraph 3 –8 (annually, during in-processing to a new duty station, and upon
+separation from service).
+(2) Ensure RMs annotate all temporarily missing documents on the review and upload them to iPERMS prior to signing and closing the review. Reviews are not considered complete and iPERMS will not
+allow them to be signed if there are temporarily missing documents listed in the review.
+(3) Ensure RMs do not conduct and sign “Soldier unavailable” reviews except in extreme circumstances. This type of review is only authorized when the Soldier is unavailable for an extended period of
+time without internet access (that is, deployed in remote area, hospital, confinement, and so forth).
+b. Soldiers and RMs are required to conduct a review of their personnel record using the record review
+tool in iPERMS during in-processing to a new duty station, annually thereafter, and prior to separation
+from the Army.
+
+AR 600–8–104 • 21 December 2026
+
+11
+
+(1) Brigade and battalion S1s, human resources noncommissioned officers, Army Reserve administrators, unit administrative technicians, and installation military personnel divisions will assist Soldiers in
+maintaining accurate and complete records by supporting the annual record review for personnel and finance documents and uploading and verifying receipt of required documents to iPERMS.
+(2) The personnel record review consists of ensuring that data on the record brief is correct and supporting documents required for filing in the AMHRR have been uploaded to iPERMS before updating entries on the record brief. Additionally, all pay entitlements listed on the leave and earnings statement must
+be reviewed to ensure key supporting documents that substantiate pay are identified and present in iPERMS.
+c. RMs have the following responsibilities regarding the record review process:
+(1) Establish a business process for conducting unit record reviews annually, during in-processing to a
+new duty station, and upon separation from service.
+(2) Initiate the review and coordinate appointments with the Soldier allowing adequate time to conduct
+a thorough review. This includes scheduling follow-up appointments with Soldiers to collect missing documents for uploading into iPERMS before signing and closing the review.
+(3) Use the “how to” guide and key supporting document matrix to conduct each review. Additionally,
+the RM must have a current copy of the Soldier’s record brief and leave and earnings statement. The
+“how to” guide, key supporting document matrix, and other information regarding record reviews can be
+found at https://www.hrc.army.mil/content/12343.
+(4) Identify temporarily and permanently missing documents and provide a list of missing documents to
+the Soldier with a suspense for providing the documents to the RM. Temporarily missing documents are
+defined as documents the Soldier or unit has in their possession or that can be retrieved from the original
+source and uploaded to iPERMS within 60 days. Documents that cannot be found and uploaded to iPERMS within 60 days will be listed as permanently missing. Soldiers that do not comply with the requirement to provide missing documents will be referred to their chain of command.
+(5) Assist Soldiers with the annual recertification of the entitlement to basic allowance for housing by
+uploading the completed DA Form 5960 (Basic Allowance for Housing (BAH) Authorization and Dependency Declaration) and uploading to iPERMS. The recertification will be completed in conjunction with the
+annual recertification of DD Form 93 (Record of Emergency Data).
+(6) Annotate all temporarily missing documents on the review and upload them to iPERMS prior to
+signing and closing the review. Reviews are not considered complete and iPERMS will not allow them to
+be signed if there are temporarily missing documents listed in the review.
+(7) Conduct and sign “Soldier unavailable” reviews in extreme circumstances. This type of review is
+only authorized when the Soldier is unavailable for an extended period of time without internet access
+(that is, deployed in remote area, confinement, and so forth).
+(8) Further mandatory procedures are prescribed in DA Pam 600 – 8– 104.
+d. Soldiers have the following requirements regarding the record review process—
+(1) Actively participate in the record review process. Commanders will not allow RMs to conduct record
+reviews without Soldier participation (Soldier unavailable reviews) unless the Soldier is truly unavailable.
+(2) Bring any newly issued personnel documents to the review for uploading to iPERMS (for example,
+awards, permanent change of station orders, dependent documents, transcripts, and so forth).
+(3) Provide any missing documents identified during the review to the RM for uploading to iPERMS
+within the provided suspense.
+(4) Annually recertify DD Form 93, SGLV Form 8286 (Servicemembers’ Group Life Insurance Election
+and Certificate), and recertify basic allowance for housing by completing DA Form 5960.
+e. Commanders, G–1s, and directors of HR must supervise, inspect, and assess this HR support function during organizational inspection programs and other assessment methods.
+f. Soldiers will be screened for the Army’s Basic Needs Allowance (BNA) Program eligibility (see AR
+637 –1), and applications for the BNA will be processed through the Soldier’s chain of command. Human
+resource officers and adjutants will maintain documentation on Soldiers who were screened and the results of the screenings. iPERMS will retain the DA Form 4187 (Personnel Action) or its system-generated
+equivalent as the authoritative, key supporting document for Soldier pay under the BNA Program.
+3–9. Management of official military personnel file folders
+The OMPF is reflective of a Soldier’s permanent record stored in iPERMS. There are various folders
+within the OMPF, which document a Soldier’s military career. Not every Soldier’s OMPF will have the
+
+AR 600–8–104 • 21 December 2026
+
+12
+
+same number and types of folders. The types and number of folders contained within the OMPF will differ
+based on career path and status (see table 3 – 1 for a complete listing of folders authorized for inclusion in
+the OMPF).
+Table 3–1
+Official military personnel file folders in the Army Military Human Resource Record —Continued
+Primary folder
+
+Secondary folder
+
+Description
+
+Performance
+
+Evaluation (EVAL)
+Education (EDUC)
+Commendatory (COMM)
+Disciplinary (DISC)
+
+The performance folder contains performance related information
+to include DA Form 67–10–1 (Company Grade Plate (O1 - O3;
+WO1 - CW2) Officer Evaluation Report), DA Form 67 –10–2 (Field
+Grade Plate (O4 - O5; CW3 - CW5) Officer Evaluation Report), DA
+Form 67–10–3 (Strategic Grade Plate (O6) Officer Evaluation Report), DA Form 67–10–4 (Strategic Grade Plate General Officer
+Evaluation Report), DA Form 2166–9– 1 (NCO Evaluation Report
+(SGT)), DA Form 2166 –9–2 (NCO Evaluation Report
+(SSG–1SG/MSG)), DA Form 2166–9– 3 (NCO Evaluation Report
+(CSM/SGM)), DA Form 1059 (Service School Academic Evaluation Report), DA Form 1059–1 (Civilian Institution Academic Evaluation Report), DA Form 1059–2 (Senior Service and Command
+and General Staff College Academic Evaluation Report), commendatory documents, specific disciplinary information, and training and education documents. The primary purpose of this folder
+is to provide necessary information to officials and selection
+boards tasked with assessing Soldiers for promotion, special programs, or tours of duty. This folder populates various board related applications (for example, Army Selection Board System and
+National Guard Army Board System).
+
+Service
+
+Service (SERV2)
+Administrative (ADMIN)
+
+The service folder contains general, administrative, and service
+documents and data. The final DA photo on file at time of separation will be transferred to the service folder as part of the permanent record.
+
+Compensation
+
+Service compensation folder contains pay substantiating documents.
+
+Restricted
+
+Restricted
+
+The restricted folder contains documents that may normally be
+considered improper for viewing by selection boards or career
+managers. Includes masked documents defined in paragraph
+3–10.
+
+Flight
+
+Flight
+
+The flight folder contains aviation service documents.
+
+Medical
+
+Health (HEA)
+Dental (DEN)
+
+The medical folder contains health information, such as accession,
+retention, or separation medical documents and periodic health
+assessment.
+
+CRSC/Traumatic Servicemembers’ Group Life Insurance (TSGLI)
+
+CRSC/TSGLI
+
+The CRSC/TSGLI folder contains supporting documentation for
+CRSC and TSGLI claims.
+
+State/territory
+
+State awards (STATEA)
+State miscellaneous
+(STATEM)
+
+The state/territory folder contains documents referencing state
+awards and personnel actions.
+
+3– 10. Document masking in the interactive Personnel Electronic Records Management System
+Document masking is the act of moving specifically identified documentation from the performance folder
+to the restricted folder within the AMHRR. Unmasking is the act of moving specifically identified documentation from the restricted folder back to the performance folder. Masking of documentation will happen in
+the following manner:
+
+AR 600–8–104 • 21 December 2026
+
+13
+
+a. For Soldiers transitioning from officer (including warrant officer) to enlisted or enlisted to officer military personnel classification, all disciplinary documents excluding court-martials or sex-related offenses
+related to the previous military personnel classification will be moved to the restricted folder.
+b. All performance documents which do not cross over from enlisted to officer or vice versa will be
+masked with the exception of awards authorized for permanent wear. If the document can be earned by
+both officer and enlisted ranks then the document will not be masked. Disqualification for good conduct
+medals and Armed Forces Reserve Medals will be masked by filing in the service folder.
+3–11. Records cross reference
+DA Form 1613 (Records Cross Reference) will be filed in the unclassified AMHRR for the following circumstances:
+a. The ORC may move documents to the restricted folder including, but not limited to, lewd photographs (only as part of an adjudicated case) or third-party information. DA Form 1613 will be placed in the
+original document location.
+b. When a classified AMHRR document is filed in iPERMS-S. DA Form 1613 will be filed in lieu of the
+classified document it references. For example, a classified evaluation will have a DA Form 1613 filed in
+the performance-evaluation folder of the unclassified iPERMS.
+3–12. Disposition of paper or microfiche records
+For HR providers possessing documents in paper or microfiche format—
+a. The military personnel records jacket, military personnel file, and career management information
+file are no longer authorized for use by any component. This does not eliminate the need for documents
+to be filed locally. Examples include, but are not limited to, local training records, DA Form 705-Test
+(Army Combat Fitness Test Scorecard), weapons qualification record, and administrative documents,
+such as general counseling documents. The disposition of these documents is governed by AR
+25– 400– 2 and the Army Records Information Management System.
+b. Any paper or microfiche AMHRR documents discovered on former Soldiers discharged, retired, or
+deceased while in service before 1 October 2002 will be mailed to the Commander, U.S. Army Human
+Resources Command (AHRC – PDR –R), 1600 Spearhead Division Avenue, Department 420, Fort Knox,
+KY 40122 –5402. Upon receipt, the ORC will ensure documents are filed at NPRC. Any paper or microfiche AMHRR documents discovered for Soldiers currently serving, discharged, retired, or deceased while
+in service after 30 September 2002 will be uploaded to iPERMS by the RM. Upon verification, paper documents that have been successfully uploaded will be returned to the Soldier or destroyed. This can be
+verified by checking the Soldier’s record in iPERMS or based on email notification that the batch was processed. If using email as verification, RMs will wait 7 days from receipt of email to destroy. Medical and
+dental records for retired or separated personnel will be sent to Army Medical Department Record Processing Center, 3370 Nacogdoches Road, Suite 116, San Antonio, TX 78217 – 3371.
+
+Chapter 4
+Management of Additional Folders in the Interactive Personnel Electronic Records
+Management System
+4–1. Additional folders in the Interactive Personnel Electronic Records Management System
+Additional folders within the AMHRR are contained in iPERMS to assist the Army in preserving valid information on a Soldier for a specific period of time. Folders listed in table 4– 1 are non-OMPF folders. Documents in these folders are not necessarily part of the permanent record and will not be transferred to
+NPRC. The required document list referenced in paragraph 3– 3 is the authoritative source for documents
+authorized for filing in folders listed in table 4– 1. Upon expiration, documents contained in these folders
+will be purged and a destruction certificate issued.
+
+AR 600–8–104 • 21 December 2026
+
+14
+
+Table 4–1
+Army Military Human Resource Record (non-official military personnel file) folders
+Primary folder
+
+Secondary
+folder
+
+Description
+
+DA photograph
+
+DA photograph
+(PHOTO2)
+
+Maintains the official electronic photograph in accordance with AR 640–30.
+Upon separation, the final photo on file will be moved to the service folder as a
+permanent document.
+
+Finance
+
+Finance record
+
+Contains documents that support pay.
+
+Finance restricted
+
+Finance restricted
+
+Contains Article 15s for the sole purpose of auditing finance records. Access
+to this folder is limited to auditors and system administrators only.
+
+Deployment/mobilization
+
+Deployment
+(DEP)
+
+Contains Regular Army, Reserve, and ARNG deployment and mobilization
+documents.
+
+Administrative
+
+Temporary admin
+
+DA-level administrative documents not authorized for filing in the OMPF.
+
+Personnel records review
+
+Assignment/deployment
+
+Contains assignment and deployment orders and information.
+
+Service data
+
+Contains service contracts, security checks, and language qualification information.
+
+Personal data
+
+Contains citizenship, proof of birth, and dependent documents.
+
+Education
+
+Contains civilian and military education documents.
+
+Awards and
+decorations
+
+Contains commendatory documents.
+
+Pay entitlements
+
+Contains documents that support specific pay entitlements.
+
+Historical reviews
+
+Contains copies of previous record reviews.
+
+4– 2. Filing instructions for additional folders
+a. The official DA photograph is governed by AR 640 – 30. iPERMS will maintain the DA photo for all
+Soldiers authorized an official photograph (see AR 640 –30). Photographs will be purged from iPERMS
+when an updated photo has been submitted. However, the final photograph captured in iPERMS will be
+moved to the service folder and maintained as a permanent document upon discharge, retirement, death
+of the Soldier, or upon expiration of the latest photo on file.
+b. The deployment/mobilization folder contains Regular Army, Reserve, and ARNG deployment and
+mobilization documents.
+c. The administrative folder is governed by the ORC and is designed to store DA-level documents that
+are not authorized for filing in the OMPF. This folder will not be used as a local file. Documents authorized
+for filing in the administrative folder are in the required documents list referenced in paragraph 3 –3. The
+finance folder contains pay supporting documents.
+
+Chapter 5
+Classified Army Military Human Resource Records
+5–1. Classified Army Military Human Resource Records documents
+Classified AMHRR documents will not be filed in the unclassified iPERMS. All classified AMHRR documents up to the level of “Secret/Not Releasable to Foreign Nationals” are required to be filed in iPERMSS. iPERMS-S is a system designated for records at the secret and below interoperability level. Documents classified as “Top Secret” or higher will not be filed in iPERMS-S. Additionally, classified documents that contain additional special access and handling or safeguarding requirements will not be accepted. Examples of these are listed below—
+a. ACCM: SECRET Alternative or Compensatory Control Measures.
+b. Country Code: SECRET Display Only.
+c. Country Name: SECRET Releasable To.
+
+AR 600–8–104 • 21 December 2026
+
+15
+
+d. EXDIS or XD: SECRET Exclusive Distribution.
+e. FGI: SECRET Foreign Government Information.
+f. FRD: SECRET Formerly Restricted Data.
+g. GE – S: SECRET Information from Germany.
+h. IMCON: SECRET Controlled Imagery.
+i. NATO – S or NS: NATO SECRET Information.
+j. ND: SECRET No Distribution.
+k. NR: SECRET NATO Restricted.
+l. NS– A: NATO SECRET ATOMAL.
+m. ORCON or OC: SECRET Originator Controlled.
+n. PROPIN: SECRET Proprietary Information.
+o. RD: SECRET Restricted Data.
+p. RELIDO: SECRET Releasable by Information Disclosure Official.
+q. SAP: Special Access Programs.
+r. SCI: SECRET Sensitive Compartmented Information.
+5–2. Requirements for classified Army Military Human Resource Record documents
+The RMs have the responsibility to upload classified AMHRR documents to iPERMS-S. As part of that
+responsibility, RMs will ensure classified AMHRR documents meet the following requirements:
+a. The document is required to be filed in the Soldier’s AMHRR in accordance with paragraph 3 –3 of
+this regulation.
+b. The document is properly classified and marked per AR 380 –5 prior to uploading to iPERMS-S. The
+following information must be on the document:
+(1) The current classification level of the document.
+(2) The applicable source of classification (“Classified By” or “Derived From” information).
+(3) The date the document must be reviewed based on declassification instructions.
+(4) SSN, Soldier name, and effective date of document.
+c. The RM must generate a corresponding DA Form 1613 for each classified document and upload
+into iPERMS (unclassified). The DA Form 1613 will list the document name and effective date in section
+g. A sample DA Form 1613 is available at https://www.hrc.army.mil/asset/19488.
+5–3. Access to the Interactive Personnel Electronic Records Management System - Secure
+Access to iPERMS-S is limited to RMs input roles only and will only be granted to RMs who process classified AMHRR documents. No view access will be granted to RMs. RMs approved to upload can access
+iPERMS-S at https://iperms-s-hrc.army.smil.mil. Information for obtaining access to iPERMS-S “how to”
+guides can be found at https://www.hrc.army.mil/content/10932.
+
+AR 600–8–104 • 21 December 2026
+
+16
+
+Appendix A
+References
+Section I
+Required Publications
+Unless otherwise stated, Department of the Army publications are available on the Army Publishing Directorate website at https://www.armypubs.army.mil/.
+DoDI 1336.08
+Military Human Resource Records Life Cycle Management (Cited in title page.) (Available at
+https://www.esd.whs.mil/dd/.)
+Section II
+Prescribed Forms
+This section contains no entries.
+
+AR 600–8–104 • 21 December 2026
+
+17
+
+Appendix B
+Internal Control Evaluation
+B–1. Function
+The function covered by this evaluation is access to iPERMS and the AMHRR. iPERMS conforms to applicable Government records management standards, including DoDI 5015.02, DoDI 8510.01, AR 25 –1,
+and AR 25– 2. Adherence to these standards protects the integrity of the information contained in iPERMS. iPERMS audits and records access to the system along with access to the information stored in
+the system. These audit logs allow creation of disposition accountability for each document in the system.
+The audit logs include tracking of information introduced or removed from the system through import, export, or transfer interfaces, as well as direct access to individual records or documents.
+B–2. Purpose
+The purpose of this evaluation is to assist the S1, military personnel divisions, or military HR office or career manager in evaluating the key internal controls listed. It is intended as a guide and does not cover all
+controls.
+B–3. Instructions
+Answers must be based on the actual testing of key internal controls by utilizing one of four test methods
+which are Inquiry, Observations, Examination, or Re-performance. Inquiry regarding a control’s effectiveness does not, by itself, provide sufficient evidence of whether a control is operating effectively and generally is corroborated through other types of control tests (observation or inspection). Answers that indicate deficiencies must be explained and corrective action identified in supporting documentation. These
+internal controls must be evaluated at least once every 5 years. Certification that the evaluation has been
+conducted must be accomplished on a DA Form 11 – 2 (Internal Control Evaluation Certification).
+B–4. Key control questions
+a. Are all requests for access submitted on a completed DD Form 2875?
+b. Is proof of all required training for access completed and submitted with request before access is
+granted to the requestor?
+c. Did the applicant clearly state the population of the Soldiers he or she is requesting to view?
+d. Did the applicant provide a unit identification code and iPERMS folders he or she is requesting to
+view?
+e. Has the applicant’s supervisor (GS– 11, sergeant first class, major, or higher) provided his or her
+email address, phone number, and signature on the DD Form 2875?
+f. If requesting access to restricted, medical, or evaluation folders, was a detailed justification provided
+as to why the access is necessary?
+g. If special access is granted, was it authorized in writing at the appropriate approval authority level?
+h. Is the security clearance level of the requestor indicated on DD Form 2875, if required in accordance with chapter 2 of this regulation?
+B–5. Supersession
+This evaluation replaces the evaluation previously published in AR 600 –8 – 104, dated 29 June 2023.
+B–6. Comments
+Help to make this a better tool for evaluating internal controls. Submit comments to the U.S. Army Human
+Resources Command (AHRC – PDR –R), at usarmy.knox.hrc.mbx.tagd-aced-apt@army.mil.
+
+AR 600–8–104 • 21 December 2026
+
+18
+
+Glossary of Terms
+Army Military Human Resource Record
+Military human resource information and/or data related to a Servicemember’s career that is resident in all
+systems of records and authoritative sources with respect to his or her time in service. Standard military
+human resource records contain information required by DoD issuances, in addition to any pertinent
+Army-specific information. Brigade or battalion adjutants, unit administrators, or military personnel division. The activity that provides records maintenance support to the Soldier’s unit.
+Contracts
+Consist of various documents from different accessioning sources that document the entry, re-entry, commission, or appointment into any component or grade in the Army.
+Custodian
+The person responsible for the safe storage, maintenance, and control of personnel records.
+Document
+A numbered document or other paper that is filed in personnel records.
+
+AR 600–8–104 • 21 December 2026
+
+19
+
+UNCLASSIFIED
+
+PIN 069467–000
+
+
