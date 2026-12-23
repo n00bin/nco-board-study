@@ -1063,6 +1063,72 @@
    ],
    "updated": [],
    "removed": []
+  },
+  {
+   "date": "2026-12-23",
+   "version": "3.81.9",
+   "source": "AR 600-8-104",
+   "added": [
+    {
+     "id": "ar600-8-19-p07",
+     "why": "New card: the 20-duty-day upload standard a Soldier can hold the S1 to"
+    },
+    {
+     "id": "ar600-8-19-p08",
+     "why": "New card: the forms every Soldier recertifies each year"
+    },
+    {
+     "id": "ar600-8-19-p09",
+     "why": "New card: the Soldier's own duties in the record review"
+    },
+    {
+     "id": "ar600-8-19-p10",
+     "why": "New card: when a review without the Soldier is allowed"
+    },
+    {
+     "id": "ar600-8-19-p11",
+     "why": "New card for the rule this edition adds from AD 2024-05: annual race and ethnicity validation in IPPS-A"
+    },
+    {
+     "id": "ar600-8-19-p12",
+     "why": "New card: Privacy Act limits on viewing records and how a Soldier reports misuse"
+    },
+    {
+     "id": "ar600-8-19-p13",
+     "why": "New card: who can direct removal of a properly filed document"
+    },
+    {
+     "id": "ar600-8-19-p14",
+     "why": "New card for the BNA rule this edition adds from AD 2023-06"
+    }
+   ],
+   "updated": [
+    {
+     "id": "ar600-8-19-p01",
+     "why": "Follow-up ref moved to the Dec 2026 edition (para 1-9 unchanged); added AR 600-8-104 paras 1-11e and 3-8, which also put the duty on Soldiers, commanders and HR providers; follow-up list now includes chiefs of Reserve personnel action centers"
+    },
+    {
+     "id": "ar600-8-19-p03",
+     "why": "Same rule in the Dec 2026 edition, still paras 3-8b and 1-11e(1); ref updated only"
+    },
+    {
+     "id": "ar600-8-19-p04",
+     "why": "Same rule in the Dec 2026 edition, still paras 1-9 and 1-11e(2)-(3); ref updated only; RM list now matches para 1-9 and is no longer shown as complete"
+    },
+    {
+     "id": "ar600-8-19-p05",
+     "why": "Same folder description in the Dec 2026 edition, para 3-9 and table 3-1; ref updated only; wording now keeps the table's 'specific disciplinary information' and 'may'"
+    },
+    {
+     "id": "ar600-8-19-p06",
+     "why": "Same 60-day rule in the Dec 2026 edition, still para 3-8c(4); ref updated only; question reworded because the Soldier's deadline is the RM's suspense, while 60 days decides temporary or permanent"
+    },
+    {
+     "id": "bk-04",
+     "why": "AR 600-8-104 refs moved to the Dec 2026 edition; review timing unchanged in paras 3-8b and 1-11e(1); second reading also fixed the answer so it no longer says weapons and fitness scores are in iPERMS (para 3-12a keeps those locally)"
+    }
+   ],
+   "removed": []
   }
  ],
  "reviewed": {
